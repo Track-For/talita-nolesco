@@ -3,17 +3,17 @@ export type ContentStatus = "confirmado" | "provisorio" | "pendente";
 export const talita = {
   name: "Talita F. Nolasco",
   role: "Psicóloga",
-  audience: "Mulheres adultas",
-  location: "Atendimento online",
+  audience: "Mulheres brasileiras que moram no exterior",
+  location: "Atendimento online, em português, para quem mora fora do Brasil",
   crp: {
     value: "06/144100",
     status: "confirmado" as ContentStatus,
     note: "Dado publicado no site profissional anterior da Talita.",
   },
   hero: {
-    title: "Psicoterapia online para mulheres.",
+    title: "Psicoterapia online para brasileiras no exterior.",
     description:
-      "Ofereço um espaço de escuta para você compreender emoções, relações e escolhas com mais clareza e acolhimento",
+      "Sou psicóloga brasileira e atendo, em português, mulheres que vivem fora do Brasil. Um espaço de escuta para cuidar das emoções, das relações e das mudanças que chegaram com a vida em outro país",
     status: "provisorio" as ContentStatus,
   },
   about: {
@@ -21,6 +21,7 @@ export const talita = {
     paragraphs: [
       "Sou formada em Psicologia pela Universidade Católica de Santos e construí minha trajetória profissional em diferentes espaços de cuidado, incluindo minha atuação no CAPS e a facilitação de grupos",
       "Meus estudos em Logoterapia e Análise Existencial ampliam minha prática, atenta à história, aos vínculos, às escolhas e aos sentidos que cada pessoa constrói ao longo da vida",
+      "Hoje atendo online brasileiras que moram em outros países. Na terapia, você fala na sua língua, com alguém que conhece as referências de onde você veio, sobre o que é viver longe de casa",
     ],
     status: "provisorio" as ContentStatus,
   },
@@ -104,22 +105,22 @@ export const journey = [
   {
     title: "Conhecer as modalidades",
     description:
-      "Conheça as formas de atendimento que ofereço e identifique qual delas você deseja compreender melhor",
+      "Veja as duas formas de atendimento online, em português, e escolha qual delas você quer entender melhor",
   },
   {
     title: "Solicitar informações",
     description:
-      "Fale comigo pelo canal profissional indicado no site para consultar disponibilidade e tirar suas dúvidas",
+      "Fale comigo pelo WhatsApp, de qualquer país, para consultar horários e tirar suas dúvidas",
   },
   {
     title: "Alinhar os detalhes",
     description:
-      "Conversamos diretamente sobre formato, disponibilidade, frequência e demais condições do atendimento",
+      "Combinamos formato, frequência, horário no seu fuso e as demais condições do atendimento",
   },
   {
     title: "Iniciar o acompanhamento",
     description:
-      "Depois do alinhamento inicial, podemos começar o acompanhamento conforme a minha disponibilidade e a sua",
+      "Depois desse alinhamento, começamos o acompanhamento online, de onde você estiver",
   },
 ] as const;
 

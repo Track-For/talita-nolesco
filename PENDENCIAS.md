@@ -1,5 +1,15 @@
 # Pendências antes de publicação
 
+## Novo posicionamento: brasileiras no exterior (2026-11-30)
+
+- Talita aprovar a nova copy (hero, "Para quem é", FAQ e CTAs). Versão de revisão no vault da Track For: `copyright/Talita Nolasco/`.
+- Confirmar no texto oficial da Resolução CFP 9/2024 as regras para atender quem mora fora do Brasil e se a lei do país da paciente exige algo.
+- Confirmar: a agenda (corpora.bio) mostra horários no fuso da paciente? Quais são as formas de pagamento para quem mora fora (Pix, Wise, PayPal, cartão internacional)?
+- Confirmar se o grupo online é só para brasileiras no exterior. Se for, dizer isso no card do grupo.
+- Ligar a indexação: definir `NEXT_PUBLIC_SITE_URL` (domínio oficial) e `NEXT_PUBLIC_ALLOW_INDEXING=true`. Sem essas variáveis, o site continua `noindex` e com o robots bloqueando tudo.
+- Tracking (GTM, GA4, consentimento e conversão de WhatsApp) ainda não existe. Próximo passo: `/tracking-gtm`.
+- `next build` às vezes avisa de uma vulnerabilidade conhecida no Next 16.4.0. Atualizar o Next numa tarefa separada.
+
 ## Aprovação profissional e conteúdo
 
 - Reconfirmar com Talita o CRP `06/144100`, já publicado no site profissional anterior, antes da publicação definitiva.

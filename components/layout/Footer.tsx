@@ -22,7 +22,7 @@ export function Footer() {
           />
           <p>
             Psicóloga · CRP {talita.crp.value}
-            <br />Atendimento online
+            <br />Atendimento online em português, no Brasil e no exterior
           </p>
           <div className="site-footer__contacts">
             <a className="site-footer__contact" href={talita.contact.href ?? "#contato"}>
@@ -43,7 +43,7 @@ export function Footer() {
         </nav>
         <div className="site-footer__legal">
           <Link href="/privacidade">Privacidade</Link>
-          <p>Ofereço atendimento psicológico online com horário previamente agendado.</p>
+          <p>Atendimento psicológico online, em português, com horário agendado no seu fuso.</p>
         </div>
       </div>
       <div className="site-footer__base">

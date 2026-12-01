@@ -15,12 +15,12 @@ export const visibleServices: Service[] = [
     slug: "individual-online",
     modality: "Atendimento individual",
     title: "Psicoterapia individual online",
-    summary: "Um encontro reservado para olharmos com atenção para a sua experiência",
+    summary: "Um encontro reservado, em português, para olharmos com atenção para a sua experiência",
     detail:
       "Construo o acompanhamento em diálogo com você, com escuta dedicada às emoções, relações, escolhas e questões que fazem parte da sua história",
     features: [
-      "Encontros individuais e online",
-      "Escuta dedicada à experiência pessoal",
+      "Sessões individuais online, em português",
+      "Horário combinado com o fuso do país onde você mora",
       "Duração e frequência informadas no contato",
     ],
     status: "confirmado",
@@ -33,7 +33,7 @@ export const visibleServices: Service[] = [
     detail:
       "Proponho um contexto coletivo de cuidado no qual conduzo a escuta e as trocas com atenção ao percurso de cada participante",
     features: [
-      "Encontros coletivos e online",
+      "Encontros coletivos online, em português",
       "Mediação feita por mim",
       "Temas e abertura de turmas sob consulta",
     ],

@@ -2362,7 +2362,7 @@ h3 {
 .journey-card > span {
   display: block;
   margin-block-end: 2.8rem;
-  color: var(--rose-ink);
+  color: var(--plum);
   font-size: 0.68rem;
   font-weight: 750;
 }
@@ -2505,6 +2505,10 @@ h3 {
   margin-block: 0 1.5rem;
   font-size: clamp(4rem, 8vw, 9rem);
   line-height: 0.86;
+}
+
+.guide-copy > .section-kicker {
+  color: var(--lavender);
 }
 
 .guide-copy > p:not(.section-kicker) {
@@ -2735,7 +2739,8 @@ h3 {
   gap: 0.55rem;
 }
 
-.form-field--message {
+.form-field--message,
+.form-field--wide {
   grid-column: 1 / -1;
 }
 
@@ -3489,7 +3494,8 @@ h3 {
     grid-template-columns: 1fr;
   }
 
-  .form-field--message {
+  .form-field--message,
+  .form-field--wide {
     grid-column: auto;
   }
 

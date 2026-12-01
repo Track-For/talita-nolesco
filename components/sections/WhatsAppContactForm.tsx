@@ -18,9 +18,11 @@ export function WhatsAppContactForm({
     const name = String(formData.get("name") ?? "").trim();
     const modality = String(formData.get("modality") ?? "").trim();
     const message = String(formData.get("message") ?? "").trim();
+    const country = String(formData.get("country") ?? "").trim();
 
     const whatsappMessage = [
       `Olá, Talita. Meu nome é ${name}.`,
+      ...(country ? [`Moro em: ${country}.`] : []),
       `Tenho interesse em: ${modality}.`,
       `Gostaria de conversar sobre: ${message}`,
       "Preenchi estas informações pelo seu site",
@@ -46,6 +48,18 @@ export function WhatsAppContactForm({
         </div>
 
         <div className="form-field">
+          <label htmlFor="contact-country">Em que país você mora?</label>
+          <input
+            autoComplete="country-name"
+            id="contact-country"
+            maxLength={60}
+            name="country"
+            placeholder="Ex.: Portugal, Estados Unidos, Canadá"
+            type="text"
+          />
+        </div>
+
+        <div className="form-field form-field--wide">
           <label htmlFor="contact-modality">Qual modalidade interessa?</label>
           <select defaultValue="" id="contact-modality" name="modality" required>
             <option disabled value="">

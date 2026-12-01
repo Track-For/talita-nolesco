@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
 import "./globals.css";
+import { allowIndexing, seo, siteUrl } from "@/lib/seo";
 
 const manrope = Manrope({
   variable: "--font-manrope",
@@ -16,27 +17,27 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  title: "Talita F. Nolasco | Psicóloga Online para Mulheres",
-  description:
-    "Ofereço psicoterapia online para mulheres que desejam compreender suas emoções, relações e a própria história.",
+  ...(siteUrl ? { metadataBase: new URL(siteUrl), alternates: { canonical: "/" } } : {}),
+  title: seo.title,
+  description: seo.description,
   applicationName: "Talita F. Nolasco",
-  keywords: [
-    "psicóloga online",
-    "psicoterapia para mulheres",
-    "psicoterapia individual online",
-    "psicoterapia em grupo online",
-  ],
+  authors: [{ name: "Talita F. Nolasco" }],
+  keywords: seo.keywords,
   openGraph: {
-    title: "Talita F. Nolasco | Psicóloga Online para Mulheres",
-    description:
-      "Ofereço um espaço para você olhar para si com mais acolhimento. Protótipo conceitual sujeito à aprovação profissional.",
+    title: seo.title,
+    description: seo.description,
+    siteName: "Talita F. Nolasco",
     locale: "pt_BR",
     type: "website",
   },
-  robots: {
-    index: false,
-    follow: false,
+  twitter: {
+    card: "summary_large_image",
+    title: seo.title,
+    description: seo.description,
   },
+  robots: allowIndexing
+    ? { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 }
+    : { index: false, follow: false },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

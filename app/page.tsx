@@ -13,6 +13,7 @@ import { MagneticLink } from "@/components/motion/MagneticLink";
 import { MotionOrchestrator } from "@/components/motion/MotionOrchestrator";
 import { OrganicThread } from "@/components/motion/OrganicThread";
 import { CinematicBridge } from "@/components/sections/CinematicBridge";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { WhatsAppContactForm } from "@/components/sections/WhatsAppContactForm";
 import { DirectionalHeading } from "@/components/ui/DirectionalHeading";
 import { OrganicFieldScene } from "@/components/webgl/OrganicFieldScene";
@@ -27,7 +28,7 @@ import talitaPensante from "@/public/images/optimized/talita-pensante-hq.webp";
 import talitaSorrindo from "@/public/images/optimized/talita-sorrindo-hq.webp";
 
 function HeroTitle() {
-  const lines = ["Psicoterapia online", "para mulheres"];
+  const lines = ["Psicoterapia online", "para brasileiras", "no exterior"];
 
   return (
     <h1>
@@ -66,6 +67,7 @@ function HeroPortraitImage() {
 export default function Home() {
   return (
     <MotionOrchestrator>
+      <JsonLd />
       <CinemaHud />
       <Header />
       <main id="conteudo">
@@ -190,8 +192,8 @@ export default function Home() {
                   lines={["Modalidades de", "atendimento online"]}
                 />
                 <p>
-                  Apresento duas formas de acompanhamento para facilitar o seu
-                  primeiro contato comigo
+                  Duas formas de acompanhamento online, em português, para você
+                  fazer terapia de onde estiver
                 </p>
               </div>
 
@@ -240,8 +242,9 @@ export default function Home() {
                 <div className="section-heading" data-reveal>
                   <h2>Para quem é este espaço?</h2>
                   <p>
-                    Não proponho uma lista de diagnósticos, mas pontos de partida
-                    possíveis para a nossa conversa
+                    Para brasileiras que vivem fora do país. Não proponho uma
+                    lista de diagnósticos, mas pontos de partida possíveis para a
+                    nossa conversa
                   </p>
                 </div>
                 <AudiencePanels />
@@ -272,13 +275,13 @@ export default function Home() {
                 data-manifesto-copy
               >
                 <p className="manifesto" data-manifesto>
-                  Sua história é maior do que um momento difícil. Há espaço para
-                  escutar o que você sente. E olhar para o que faz sentido para
-                  você
+                  Sua história é maior do que um momento difícil, e ela não
+                  ficou no Brasil quando você partiu. Há espaço para escutar o
+                  que você sente, na sua língua
                 </p>
                 <p className="manifesto-note">
                   Entre sentir e florescer existe um caminho que não precisa ser
-                  percorrido sozinha
+                  percorrido sozinha, mesmo longe de casa
                 </p>
               </div>
             </section>
@@ -390,8 +393,9 @@ export default function Home() {
               <div className="contact-form-intro" data-reveal>
                 <h2>Conte-me um pouco do que você procura</h2>
                 <p>
-                  Preencha os campos para preparar sua mensagem. Você poderá
-                  revisar tudo no WhatsApp antes de enviar
+                  Conte também em que país você mora, para combinarmos um
+                  horário que funcione no seu fuso. Você revisa tudo no WhatsApp
+                  antes de enviar
                 </p>
               </div>
               <div data-reveal>
@@ -430,8 +434,8 @@ export default function Home() {
                 lines={["Sua história merece", "um espaço de escuta"]}
               />
               <p className="contact-section__lead">
-                Conheça as modalidades de psicoterapia online e converse comigo
-                sobre a possibilidade de iniciar seu acompanhamento
+                Onde quer que você esteja, converse comigo sobre começar a
+                psicoterapia online, em português
               </p>
               <MagneticLink
                 href={talita.contact.schedulingHref}

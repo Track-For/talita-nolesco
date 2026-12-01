@@ -279,6 +279,7 @@ export function MotionOrchestrator({ children }: { children: ReactNode }) {
           manifestoSplit = SplitText.create(manifesto, {
             type: "words",
             wordsClass: "manifesto-word",
+            aria: "none",
           });
 
           media.add("(max-width: 900px)", () => {

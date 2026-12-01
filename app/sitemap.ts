@@ -1,20 +1,12 @@
 import type { MetadataRoute } from "next";
+import { siteUrl } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
   if (!siteUrl) return [];
+  const lastModified = new Date();
 
   return [
-    {
-      url: siteUrl,
-      changeFrequency: "monthly",
-      priority: 1,
-    },
-    {
-      url: `${siteUrl}/privacidade`,
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
+    { url: siteUrl, lastModified, changeFrequency: "monthly", priority: 1 },
+    { url: `${siteUrl}/privacidade`, lastModified, changeFrequency: "yearly", priority: 0.3 },
   ];
 }
-

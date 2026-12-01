@@ -6,20 +6,20 @@ import talitaPensante from "@/public/images/optimized/talita-pensante-hq.webp";
 
 const panels = [
   {
-    title: "Quando a ansiedade ocupa espaço demais",
-    text: "Para quem deseja conversar sobre preocupações, sobrecarga e a forma como isso atravessa o cotidiano",
+    title: "Quando a saudade pesa",
+    text: "Para quem sente falta da família, dos amigos e do jeito de casa, e às vezes se sente dividida entre dois lugares",
   },
   {
-    title: "Quando a insegurança limita escolhas",
-    text: "Para olhar com cuidado para dúvidas, autocrítica e maneiras de se posicionar diante da própria vida",
+    title: "Quando a adaptação cansa",
+    text: "Para conversar sobre língua, trabalho, burocracia e a sensação de recomeçar do zero em outro país",
   },
   {
-    title: "Quando as relações pedem compreensão",
-    text: "Para elaborar conflitos, vínculos e repetições sem transformar experiências complexas em fórmulas simples",
+    title: "Quando a solidão e a ansiedade aparecem",
+    text: "Para quem está longe da rede de apoio e precisa de um espaço só seu para falar de preocupações e sobrecarga",
   },
   {
-    title: "Quando existe vontade de se conhecer",
-    text: "Para mulheres que buscam um espaço de escuta e reflexão, mesmo sem uma resposta pronta sobre por onde começar",
+    title: "Quando as relações mudam",
+    text: "Para elaborar o que muda no casal, na maternidade e nos vínculos com quem ficou no Brasil, sem fórmulas simples",
   },
 ] as const;
 

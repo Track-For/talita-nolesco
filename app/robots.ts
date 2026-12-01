@@ -1,14 +1,14 @@
 import type { MetadataRoute } from "next";
+import { allowIndexing, siteUrl } from "@/lib/seo";
 
 export default function robots(): MetadataRoute.Robots {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
+  if (!allowIndexing) {
+    return { rules: { userAgent: "*", disallow: "/" } };
+  }
 
+  // Buscadores e IAs liberados (OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude etc.)
   return {
-    rules: {
-      userAgent: "*",
-      disallow: "/",
-    },
-    ...(siteUrl ? { sitemap: `${siteUrl}/sitemap.xml` } : {}),
+    rules: { userAgent: "*", allow: "/" },
+    sitemap: `${siteUrl}/sitemap.xml`,
   };
 }
-

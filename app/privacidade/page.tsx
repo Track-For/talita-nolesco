@@ -1,8 +1,11 @@
 import Link from "next/link";
+import { siteUrl } from "@/lib/seo";
 
 export const metadata = {
   title: "Privacidade | Talita F. Nolasco",
-  description: "Informações de privacidade do protótipo conceitual.",
+  description:
+    "Como a psicóloga Talita F. Nolasco trata os dados de quem entra em contato pelo site.",
+  ...(siteUrl ? { alternates: { canonical: "/privacidade" } } : {}),
 };
 
 export default function PrivacyPage() {
