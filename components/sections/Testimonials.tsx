@@ -130,7 +130,7 @@ export function Testimonials({ approved }: { approved: boolean }) {
       ref={sectionRef}
       aria-labelledby="testimonials-title"
       className={`testimonials-section ${immersive ? "is-immersive" : "is-fallback"}`}
-      data-chapter-index="06"
+      data-chapter-index="07"
       data-chapter-label="Sentir"
       data-chapter-proxy
       data-header-tone="dark"

@@ -6,7 +6,7 @@ export function CinematicBridge() {
     <section
       aria-labelledby="cinematic-bridge-title"
       className="cinematic-bridge"
-      data-chapter-index="07"
+      data-chapter-index="08"
       data-chapter-label="Perseverança"
       data-cinema-bridge
       data-header-tone="light"

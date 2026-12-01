@@ -228,13 +228,38 @@ export default function Home() {
             </div>
           </section>
 
+          <section
+            className="contact-form-section"
+            data-chapter-index="05"
+            data-chapter-label="Contato"
+            data-header-tone="light"
+            id="contato"
+          >
+            <div className="section-frame contact-form-layout">
+              <div className="contact-form-intro" data-reveal>
+                <h2>Conte-me um pouco do que você procura</h2>
+                <p>
+                  Conte também em que país você mora, para combinarmos um
+                  horário que funcione no seu fuso. Você revisa tudo no WhatsApp
+                  antes de enviar
+                </p>
+              </div>
+              <div data-reveal>
+                <WhatsAppContactForm
+                  displayPhone={talita.contact.displayPhone}
+                  whatsappNumber={talita.contact.whatsappNumber}
+                />
+              </div>
+            </div>
+          </section>
+
           <div
             className="audience-sentir-sequence"
             data-audience-sentir-sequence
           >
             <section
               className="audience-section"
-              data-chapter-index="05"
+              data-chapter-index="06"
               data-chapter-label="Para quem"
               data-header-tone="light"
             >
@@ -253,7 +278,7 @@ export default function Home() {
 
             <section
               className="manifesto-section"
-              data-chapter-index="06"
+              data-chapter-index="07"
               data-chapter-label="Sentir"
               data-header-tone="dark"
               data-manifesto-section
@@ -315,7 +340,7 @@ export default function Home() {
 
           <section
             className="journey-section"
-            data-chapter-index="09"
+            data-chapter-index="10"
             data-chapter-label="Caminho"
             data-header-tone="light"
             id="primeiro-contato"
@@ -360,7 +385,7 @@ export default function Home() {
 
           <section
             className="faq-section"
-            data-chapter-index="12"
+            data-chapter-index="13"
             data-chapter-label="Dúvidas"
             data-header-tone="light"
             id="duvidas"
@@ -382,30 +407,6 @@ export default function Home() {
             </div>
           </section>
 
-          <section
-            className="contact-form-section"
-            data-chapter-index="13"
-            data-chapter-label="Contato"
-            data-header-tone="light"
-            id="contato"
-          >
-            <div className="section-frame contact-form-layout">
-              <div className="contact-form-intro" data-reveal>
-                <h2>Conte-me um pouco do que você procura</h2>
-                <p>
-                  Conte também em que país você mora, para combinarmos um
-                  horário que funcione no seu fuso. Você revisa tudo no WhatsApp
-                  antes de enviar
-                </p>
-              </div>
-              <div data-reveal>
-                <WhatsAppContactForm
-                  displayPhone={talita.contact.displayPhone}
-                  whatsappNumber={talita.contact.whatsappNumber}
-                />
-              </div>
-            </div>
-          </section>
 
           <section className="contact-section" data-header-tone="dark">
             <div
