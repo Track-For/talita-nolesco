@@ -16,7 +16,7 @@ export function GuideSection({ guide }: { guide: Guide }) {
     <section
       aria-labelledby="guide-title"
       className="guide-section"
-      data-chapter-index="11"
+      data-chapter-index="12"
       data-chapter-label="E-book"
       data-header-tone="dark"
       id="ebook"

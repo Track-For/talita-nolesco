@@ -12,7 +12,7 @@ export function PracticeResources({
   return (
     <section
       className="resources-section"
-      data-chapter-index="10"
+      data-chapter-index="11"
       data-chapter-label="Recursos"
       data-header-tone="light"
     >

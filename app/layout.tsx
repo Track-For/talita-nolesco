@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
 import "./globals.css";
+import { allowIndexing, homeUrl, site } from "@/lib/site";
 
 const manrope = Manrope({
   variable: "--font-manrope",
@@ -16,32 +17,33 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  title: "Talita F. Nolasco | Psicóloga Online para Mulheres",
-  description:
-    "Ofereço psicoterapia online para mulheres que desejam compreender suas emoções, relações e a própria história.",
-  applicationName: "Talita F. Nolasco",
-  keywords: [
-    "psicóloga online",
-    "psicoterapia para mulheres",
-    "psicoterapia individual online",
-    "psicoterapia em grupo online",
-  ],
+  ...(homeUrl && { metadataBase: new URL(homeUrl), alternates: { canonical: homeUrl } }),
+  ...(site.googleVerification && { verification: { google: site.googleVerification } }),
+  title: site.title,
+  description: site.description,
+  applicationName: site.name,
+  authors: [{ name: site.name }],
   openGraph: {
-    title: "Talita F. Nolasco | Psicóloga Online para Mulheres",
-    description:
-      "Ofereço um espaço para você olhar para si com mais acolhimento. Protótipo conceitual sujeito à aprovação profissional.",
-    locale: "pt_BR",
+    title: site.title,
+    description: site.description,
+    siteName: site.name,
+    locale: site.locale,
+    url: homeUrl,
     type: "website",
   },
-  robots: {
-    index: false,
-    follow: false,
+  twitter: {
+    card: "summary_large_image",
+    title: site.title,
+    description: site.description,
   },
+  robots: allowIndexing
+    ? { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 }
+    : { index: false, follow: false },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html className={`${manrope.variable} ${cormorant.variable}`} lang="pt-BR">
+    <html className={`${manrope.variable} ${cormorant.variable}`} lang={site.language}>
       <body>{children}</body>
     </html>
   );

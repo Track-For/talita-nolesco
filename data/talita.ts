@@ -3,17 +3,18 @@ export type ContentStatus = "confirmado" | "provisorio" | "pendente";
 export const talita = {
   name: "Talita F. Nolasco",
   role: "Psicóloga",
-  audience: "Mulheres adultas",
-  location: "Atendimento online",
+  audience:
+    "Adultos que buscam psicoterapia online para ansiedade, depressão, relacionamentos e autoestima, no Brasil e no exterior",
+  location: "Atendimento online, em português, no Brasil e no exterior",
   crp: {
     value: "06/144100",
     status: "confirmado" as ContentStatus,
     note: "Dado publicado no site profissional anterior da Talita.",
   },
   hero: {
-    title: "Psicoterapia online para mulheres.",
+    title: "Psicoterapia online para ansiedade, depressão e autoestima.",
     description:
-      "Ofereço um espaço de escuta para você compreender emoções, relações e escolhas com mais clareza e acolhimento",
+      "Sou psicóloga e atendo online, em português, quem vive no Brasil ou no exterior. Um espaço de escuta para cuidar da ansiedade, do desânimo, das relações e da forma como você se vê",
     status: "provisorio" as ContentStatus,
   },
   about: {
@@ -21,6 +22,7 @@ export const talita = {
     paragraphs: [
       "Sou formada em Psicologia pela Universidade Católica de Santos e construí minha trajetória profissional em diferentes espaços de cuidado, incluindo minha atuação no CAPS e a facilitação de grupos",
       "Meus estudos em Logoterapia e Análise Existencial ampliam minha prática, atenta à história, aos vínculos, às escolhas e aos sentidos que cada pessoa constrói ao longo da vida",
+      "Hoje atendo online, em atendimento individual e em grupo, pessoas no Brasil e brasileiros que moram em outros países. Também acompanho psicólogos recém-formados em supervisão clínica, no começo da prática",
     ],
     status: "provisorio" as ContentStatus,
   },
@@ -47,7 +49,7 @@ export const talita = {
     label: "Solicitar informações sobre o atendimento",
     displayPhone: "+55 13 99105-4065",
     email: "psitalitanolasco@gmail.com",
-    schedulingHref: "https://corpora.bio/psitalitanolascog",
+    schedulingHref: "https://calendar.app.google/xyeXcCpe66M8kiPf6",
     whatsappNumber: "5513991054065",
     status: "confirmado" as ContentStatus,
     note: "Contato profissional pelo WhatsApp.",
@@ -104,22 +106,22 @@ export const journey = [
   {
     title: "Conhecer as modalidades",
     description:
-      "Conheça as formas de atendimento que ofereço e identifique qual delas você deseja compreender melhor",
+      "Veja as formas de atendimento online, em português, e escolha qual delas você quer entender melhor",
   },
   {
     title: "Solicitar informações",
     description:
-      "Fale comigo pelo canal profissional indicado no site para consultar disponibilidade e tirar suas dúvidas",
+      "Escolha um horário na agenda online ou fale comigo pelo WhatsApp, de qualquer país, para tirar suas dúvidas",
   },
   {
     title: "Alinhar os detalhes",
     description:
-      "Conversamos diretamente sobre formato, disponibilidade, frequência e demais condições do atendimento",
+      "Combinamos formato, frequência, horário (no seu fuso, se você mora fora) e as demais condições do atendimento",
   },
   {
     title: "Iniciar o acompanhamento",
     description:
-      "Depois do alinhamento inicial, podemos começar o acompanhamento conforme a minha disponibilidade e a sua",
+      "Depois desse alinhamento, começamos o acompanhamento online, de onde você estiver",
   },
 ] as const;
 

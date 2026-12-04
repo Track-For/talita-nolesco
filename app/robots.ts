@@ -1,14 +1,16 @@
 import type { MetadataRoute } from "next";
+import { allowIndexing, homeUrl } from "@/lib/site";
 
 export default function robots(): MetadataRoute.Robots {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
+  if (!allowIndexing || !homeUrl) {
+    return { rules: { userAgent: "*", disallow: "/" } };
+  }
 
   return {
-    rules: {
-      userAgent: "*",
-      disallow: "/",
-    },
-    ...(siteUrl ? { sitemap: `${siteUrl}/sitemap.xml` } : {}),
+    rules: [
+      { userAgent: "*", allow: "/" },
+      { userAgent: "OAI-SearchBot", allow: "/" },
+    ],
+    sitemap: `${homeUrl}sitemap.xml`,
   };
 }
-

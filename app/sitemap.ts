@@ -1,20 +1,6 @@
 import type { MetadataRoute } from "next";
+import { allowIndexing, homeUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
-  if (!siteUrl) return [];
-
-  return [
-    {
-      url: siteUrl,
-      changeFrequency: "monthly",
-      priority: 1,
-    },
-    {
-      url: `${siteUrl}/privacidade`,
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-  ];
+  return allowIndexing && homeUrl ? [{ url: homeUrl }] : [];
 }
-

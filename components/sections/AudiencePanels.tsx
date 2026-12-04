@@ -6,20 +6,20 @@ import talitaPensante from "@/public/images/optimized/talita-pensante-hq.webp";
 
 const panels = [
   {
-    title: "Quando a ansiedade ocupa espaço demais",
-    text: "Para quem deseja conversar sobre preocupações, sobrecarga e a forma como isso atravessa o cotidiano",
+    title: "Quando a ansiedade toma conta",
+    text: "Para quem vive com a cabeça acelerada, preocupações que não param e um corpo que parece sempre em alerta",
   },
   {
-    title: "Quando a insegurança limita escolhas",
-    text: "Para olhar com cuidado para dúvidas, autocrítica e maneiras de se posicionar diante da própria vida",
+    title: "Quando o desânimo se instala",
+    text: "Para quem perdeu a vontade, sente um vazio difícil de explicar ou percebe que a tristeza já não passa sozinha",
   },
   {
-    title: "Quando as relações pedem compreensão",
-    text: "Para elaborar conflitos, vínculos e repetições sem transformar experiências complexas em fórmulas simples",
+    title: "Quando as relações pesam",
+    text: "Para olhar para conflitos no casal, na família e nas amizades, e para padrões que se repetem nos vínculos",
   },
   {
-    title: "Quando existe vontade de se conhecer",
-    text: "Para mulheres que buscam um espaço de escuta e reflexão, mesmo sem uma resposta pronta sobre por onde começar",
+    title: "Quando a autoestima fica frágil",
+    text: "Para quem se cobra demais, se compara o tempo todo ou tem dificuldade de reconhecer o próprio valor",
   },
 ] as const;
 

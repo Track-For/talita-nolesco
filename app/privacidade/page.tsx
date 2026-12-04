@@ -1,8 +1,15 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+import { allowIndexing, site } from "@/lib/site";
 
-export const metadata = {
+export const metadata: Metadata = {
   title: "Privacidade | Talita F. Nolasco",
-  description: "Informações de privacidade do protótipo conceitual.",
+  description:
+    "Como a psicóloga Talita F. Nolasco trata os dados de quem entra em contato pelo site.",
+  ...(site.url && { alternates: { canonical: "/privacidade" } }),
+  robots: { index: false, follow: allowIndexing },
+  openGraph: null,
+  twitter: null,
 };
 
 export default function PrivacyPage() {
