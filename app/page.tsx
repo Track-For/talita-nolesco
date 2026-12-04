@@ -29,7 +29,7 @@ import talitaPensante from "@/public/images/optimized/talita-pensante-hq.webp";
 import talitaSorrindo from "@/public/images/optimized/talita-sorrindo-hq.webp";
 
 function HeroTitle() {
-  const lines = ["Psicoterapia online", "para ansiedade,", "depressão e autoestima"];
+  const lines = ["Psicoterapia online,", "em português,", "no seu tempo"];
 
   return (
     <h1>
@@ -306,8 +306,9 @@ export default function Home() {
                   para escutar o que você sente, no seu tempo e na sua língua
                 </p>
                 <p className="manifesto-note">
-                  Entre sentir e florescer existe um caminho que você não
-                  precisa percorrer sem companhia, perto ou longe de casa
+                  Entre sentir e florescer existe um caminho, com o tempo de
+                  cada um. Você não precisa percorrê-lo sem companhia, perto
+                  ou longe de casa
                 </p>
               </div>
             </section>
@@ -360,8 +361,8 @@ export default function Home() {
                   </HighlightedText>
                 </h2>
                 <p>
-                  Do seu interesse inicial ao começo do acompanhamento, sigo
-                  com você por etapas que tornam o processo mais claro
+                  Antes de começar, combinamos cada etapa com calma, para que
+                  você saiba como o acompanhamento funciona
                 </p>
               </div>
               <div className="journey-cards">

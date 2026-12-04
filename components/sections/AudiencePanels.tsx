@@ -11,7 +11,7 @@ const panels = [
   },
   {
     title: "Quando o desânimo se instala",
-    text: "Para quem perdeu a vontade, sente um vazio difícil de explicar ou percebe que a tristeza já não passa sozinha",
+    text: "Para quem perdeu a vontade, sente um vazio difícil de explicar ou percebe que a tristeza tem ficado por mais tempo",
   },
   {
     title: "Quando as relações pesam",

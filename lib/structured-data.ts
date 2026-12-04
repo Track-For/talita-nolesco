@@ -64,7 +64,7 @@ export function buildJsonLd() {
       {
         "@type": "Service",
         ...ref("atendimentos"),
-        name: "Psicoterapia online para ansiedade, depressão, relacionamentos e autoestima",
+        name: "Psicoterapia online em português",
         description: site.description,
         url: homeUrl && id("atendimentos"),
         serviceType: "Psicoterapia online",

@@ -22,9 +22,9 @@ function readSiteUrl(value: string | undefined) {
 
 export const site = {
   name: talita.name,
-  title: "Psicóloga Online: Ansiedade, Depressão e Autoestima | Talita Nolasco",
+  title: "Psicóloga Online em Português | Talita Nolasco",
   description:
-    "Psicoterapia online em português para ansiedade, depressão, relacionamentos e autoestima, no Brasil e no exterior. Atendimento individual, em grupo e supervisão clínica para psicólogos recém-formados com Talita F. Nolasco.",
+    "Psicoterapia online em português, no Brasil e no exterior: escuta para ansiedade, depressão, relações e autoestima. Atendimento individual e em grupo.",
   language: "pt-BR",
   locale: "pt_BR",
   url: readSiteUrl(process.env.NEXT_PUBLIC_SITE_URL),
