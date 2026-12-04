@@ -28,7 +28,7 @@ Use os tokens de `app/globals.css` para aplicar a paleta. A proporção é aprox
 
 ## Componentes e interação
 
-- Reaproveite as variantes de `MagneticLink`. Use a ação preenchida como chamada principal, o link de texto para navegação de apoio e a variante clara nas seções escuras.
+- Reaproveite as variantes de `ShineLink` (`components/ui/ShineLink.tsx`). No hover e no foco, um gradiente gira no anel do botão e volta à posição inicial ao sair (hook `useShineSpin`); com movimento reduzido ele fica parado. Use a ação preenchida como chamada principal, o link de texto para navegação de apoio e a variante clara nas seções escuras.
 - Mantenha foco visível e alvos interativos de pelo menos 44 px. Preserve a semântica nativa de links, botões e do acordeão de perguntas frequentes.
 - Use movimento para marcar transições e revelar retratos com moderação. Mantenha o conteúdo legível e navegável com movimento reduzido. Empilhe os capítulos do reel em telas de até 900 px ou quando a preferência por movimento reduzido estiver ativa.
 

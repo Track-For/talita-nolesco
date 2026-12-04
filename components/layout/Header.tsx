@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { navigation } from "@/data/navigation";
 import { talita } from "@/data/talita";
-import { MagneticLink } from "@/components/motion/MagneticLink";
+import { ShineLink } from "@/components/ui/ShineLink";
 
 export function Header() {
   const [compact, setCompact] = useState(false);
@@ -88,9 +88,9 @@ export function Header() {
         </nav>
 
         <div className="header-action">
-          <MagneticLink href={talita.contact.schedulingHref} variant="outline">
+          <ShineLink href={talita.contact.schedulingHref} variant="outline">
             Agendar atendimento
-          </MagneticLink>
+          </ShineLink>
         </div>
 
         <button
