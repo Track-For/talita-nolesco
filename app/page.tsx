@@ -136,9 +136,11 @@ export default function Home() {
                 <DirectionalHeading
                   lines={["Minha trajetória dedicada", "à escuta e ao cuidado"]}
                 />
-                {talita.about.paragraphs.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
-                ))}
+                <ul className="about-topics">
+                  {talita.about.topics.map((topic) => (
+                    <li key={topic}>{topic}</li>
+                  ))}
+                </ul>
               </div>
 
               <figure
