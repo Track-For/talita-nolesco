@@ -22,7 +22,7 @@ function readSiteUrl(value: string | undefined) {
 
 export const site = {
   name: talita.name,
-  title: "Psicóloga Online em Português | Talita Nolasco",
+  title: "Talita Nolasco | Psicóloga Online · Terapia Individual e em Grupo",
   description:
     "Psicoterapia online em português, no Brasil e no exterior: escuta para ansiedade, depressão, relações e autoestima. Atendimento individual e em grupo.",
   language: "pt-BR",

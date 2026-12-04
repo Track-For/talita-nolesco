@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
-export const alt = "Talita F. Nolasco, psicóloga online para ansiedade, depressão e autoestima";
+export const alt = "Talita F. Nolasco, psicóloga online: terapia individual e em grupo";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -27,10 +27,10 @@ export default async function OpengraphImage() {
             Talita F. Nolasco · Psicóloga
           </div>
           <div style={{ fontSize: 64, lineHeight: 1.05, marginTop: 24, color: "#342f48" }}>
-            Psicoterapia online para ansiedade, depressão e autoestima
+            Psicoterapia online, um espaço para falar de você
           </div>
           <div style={{ fontSize: 28, marginTop: 28, color: "#5c5765" }}>
-            No Brasil e no exterior, em português
+            Terapia individual e em grupo, no Brasil e no exterior
           </div>
         </div>
         <img alt="" height={630} src={src} style={{ objectFit: "cover" }} width={520} />
