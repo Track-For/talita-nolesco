@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-const SPIN_DURATION = 3000;
+const SPIN_DURATION = 1200;
 
 /**
  * Gira o gradiente do botão enquanto ele está com hover ou foco e, ao sair,
