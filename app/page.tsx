@@ -29,7 +29,7 @@ import talitaPensante from "@/public/images/optimized/talita-pensante-hq.webp";
 import talitaSorrindo from "@/public/images/optimized/talita-sorrindo-hq.webp";
 
 function HeroTitle() {
-  const lines = ["Psicoterapia online,", "em português,", "no seu tempo"];
+  const lines = ["Psicoterapia online,", "um espaço para", "falar de você"];
 
   return (
     <h1>

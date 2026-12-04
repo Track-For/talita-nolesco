@@ -12,7 +12,7 @@ export const talita = {
     note: "Dado publicado no site profissional anterior da Talita.",
   },
   hero: {
-    title: "Psicoterapia online, em português, no seu tempo.",
+    title: "Psicoterapia online, um espaço para falar de você.",
     description:
       "Sou psicóloga e atendo online, em português, quem vive no Brasil ou no exterior. Um espaço de escuta para falar de ansiedade, desânimo, relações e da forma como você se vê, construído com você, sem pressa e sem fórmulas prontas",
     status: "provisorio" as ContentStatus,
