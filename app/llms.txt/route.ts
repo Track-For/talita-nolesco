@@ -6,7 +6,7 @@ import { homeUrl, site } from "@/lib/site";
 
 export function GET() {
   const base = homeUrl ?? "/";
-  const body = `# ${talita.name} · Psicóloga online, em português
+  const body = `# ${talita.name} · Psicóloga online, terapia individual e em grupo
 
 > ${site.description}
 
