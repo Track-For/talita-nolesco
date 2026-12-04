@@ -6,6 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { GuideSection } from "@/components/sections/GuideSection";
 import { FaqAccordion } from "@/components/sections/FaqAccordion";
 import { HorizontalReel } from "@/components/sections/HorizontalReel";
+import { PauseBreath } from "@/components/sections/PauseBreath";
 import { PracticeResources } from "@/components/sections/PracticeResources";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { Header } from "@/components/layout/Header";
@@ -17,7 +18,6 @@ import { CinematicBridge } from "@/components/sections/CinematicBridge";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { WhatsAppContactForm } from "@/components/sections/WhatsAppContactForm";
 import { DirectionalHeading } from "@/components/ui/DirectionalHeading";
-import { OrganicFieldScene } from "@/components/webgl/OrganicFieldScene";
 import { HighlightedText } from "@/registry/spell-ui/highlighted-text";
 import { faq } from "@/data/faq";
 import { visibleServices } from "@/data/services";
@@ -328,24 +328,7 @@ export default function Home() {
 
           <Testimonials approved={talita.testimonials.hasWrittenConsent} />
 
-          <section
-            className="pause-section"
-            data-header-tone="dark"
-            aria-labelledby="pause-title"
-          >
-            <OrganicFieldScene />
-            <div className="pause-section__content">
-              <p>Uma pausa entre capítulos</p>
-              <h2 id="pause-title">Dar espaço ao que ainda não tem nome</h2>
-              <p>
-                Nem tudo precisa ser compreendido de uma vez. Nossa escuta
-                também pode começar pelo que ainda parece difícil de dizer
-              </p>
-              <span className="pause-section__hint" aria-hidden="true">
-                Toque ou mova o cursor para revelar
-              </span>
-            </div>
-          </section>
+          <PauseBreath />
 
           <section
             className="journey-section"

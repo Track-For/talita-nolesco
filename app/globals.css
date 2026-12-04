@@ -2137,66 +2137,70 @@ h3 {
   background: var(--ivory);
 }
 
-/* WebGL pause */
+/* Pausa: respiração guiada */
 .pause-section {
   position: relative;
   display: grid;
   min-height: min(90dvh, 58rem);
   place-items: center;
   overflow: hidden;
-  background: var(--plum-deep);
+  background:
+    radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--plum) 55%, transparent), transparent 62%),
+    var(--plum-deep);
   color: var(--ivory);
 }
 
-.pause-section::after {
-  position: absolute;
-  z-index: 1;
-  inset: 0;
-  background: radial-gradient(
-    circle at center,
-    color-mix(in srgb, var(--plum-deep) 58%, transparent),
-    transparent 72%
-  );
-  content: "";
-  pointer-events: none;
-}
-
-.organic-field {
+.pause-breath {
   position: absolute;
   z-index: 0;
-  inset: 0;
+  top: 50%;
+  left: 50%;
+  width: min(78vw, 46rem);
+  aspect-ratio: 1;
   pointer-events: none;
+  transform: translate(-50%, -50%);
 }
 
-.organic-field canvas {
-  position: absolute !important;
-  inset: 0;
-  width: 100% !important;
-  height: 100% !important;
-  opacity: 0;
-  transition: opacity 700ms ease;
-}
-
-.organic-field[data-enhanced="true"] canvas {
-  opacity: 1;
-}
-
-.organic-field__poster {
+.pause-breath__ring,
+.pause-breath__core {
   position: absolute;
   inset: 0;
-  background:
-    radial-gradient(circle at 26% 22%, color-mix(in srgb, var(--plum) 32%, transparent), transparent 34%),
-    radial-gradient(circle at 78% 78%, color-mix(in srgb, var(--gold) 14%, transparent), transparent 35%),
-    var(--plum-deep);
-}
-
-.organic-field__poster::after {
-  position: absolute;
-  inset: -20%;
-  border: 1px solid color-mix(in srgb, var(--ivory) 18%, transparent);
   border-radius: 50%;
-  content: "";
-  transform: rotate(-12deg);
+  animation: pause-breathe 8s ease-in-out infinite;
+}
+
+.pause-breath__ring--outer {
+  border: 1px solid color-mix(in srgb, var(--mist) 22%, transparent);
+}
+
+.pause-breath__ring--middle {
+  inset: 12%;
+  border: 1px solid color-mix(in srgb, var(--gold) 34%, transparent);
+  animation-delay: -0.4s;
+}
+
+.pause-breath__core {
+  inset: 24%;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--gold) 22%, transparent),
+    color-mix(in srgb, var(--mist) 10%, transparent) 55%,
+    transparent 72%
+  );
+  filter: blur(6px);
+  animation-delay: -0.8s;
+}
+
+@keyframes pause-breathe {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.72);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 .pause-section__content {
@@ -2207,7 +2211,6 @@ h3 {
   justify-items: center;
   padding: 6rem var(--page-pad);
   text-align: center;
-  text-shadow: 0 0.35rem 1.8rem color-mix(in srgb, #0b0910 64%, transparent);
 }
 
 .pause-section__content h2 {
@@ -2222,39 +2225,43 @@ h3 {
 }
 
 .pause-section__content > p:first-child {
-  color: var(--ivory);
+  color: var(--gold);
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.13em;
   text-transform: uppercase;
 }
 
-.pause-section__hint {
-  display: inline-flex;
-  align-items: center;
-  margin-block-start: 2.5rem;
-  border: 1px solid color-mix(in srgb, var(--ivory) 20%, transparent);
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--plum-deep) 34%, transparent);
-  box-shadow: inset 0 1px 0 color-mix(in srgb, white 12%, transparent);
-  color: color-mix(in srgb, var(--ivory) 64%, transparent);
-  font-size: 0.56rem;
-  font-weight: 700;
-  gap: 0.55rem;
-  letter-spacing: 0.14em;
-  padding: 0.62rem 0.85rem;
-  text-transform: uppercase;
-  -webkit-backdrop-filter: blur(14px) saturate(130%);
-  backdrop-filter: blur(14px) saturate(130%);
+.pause-breath__cue {
+  position: relative;
+  display: grid;
+  margin-block-start: 2.4rem;
+  color: var(--gold);
+  font-family: var(--font-cormorant), serif;
+  font-size: 1.35rem;
+  font-style: italic;
+  letter-spacing: 0.04em;
 }
 
-.pause-section__hint::before {
-  width: 0.34rem;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: var(--gold);
-  box-shadow: 0 0 0.75rem var(--gold);
-  content: "";
+.pause-breath__cue > span {
+  grid-area: 1 / 1;
+  animation: pause-cue-in 8s ease-in-out infinite;
+}
+
+.pause-breath__cue-out {
+  animation-name: pause-cue-out !important;
+}
+
+@keyframes pause-cue-in {
+  0%, 42% { opacity: 1; }
+  47%, 97% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes pause-cue-out {
+  0%, 48% { opacity: 0; }
+  53%, 92% { opacity: 1; }
+  97%, 100% { opacity: 0; }
 }
 
 /* Journey */
@@ -3865,9 +3872,8 @@ h3 {
     font-size: clamp(3.5rem, 17vw, 5.8rem);
   }
 
-  .pause-section__hint {
-    display: inline-flex;
-    margin-block-start: 1.75rem;
+  .pause-breath {
+    width: min(118vw, 34rem);
   }
 
   .journey-card {
@@ -4014,7 +4020,13 @@ h3 {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .pause-section__hint {
+  .pause-breath__ring,
+  .pause-breath__core {
+    animation: none;
+    transform: scale(0.86);
+  }
+
+  .pause-breath__cue {
     display: none;
   }
 
