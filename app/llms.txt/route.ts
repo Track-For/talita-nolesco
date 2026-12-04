@@ -6,7 +6,7 @@ import { homeUrl, site } from "@/lib/site";
 
 export function GET() {
   const base = homeUrl ?? "/";
-  const body = `# ${talita.name} · Psicóloga online para ansiedade, depressão e autoestima
+  const body = `# ${talita.name} · Psicóloga online, em português
 
 > ${site.description}
 
@@ -37,6 +37,8 @@ ${socialLinks.map((s) => `- ${s.label}: ${s.href}`).join("\n")}
 - [Primeiro contato](${base}#primeiro-contato): etapas para começar
 - [Perguntas frequentes](${base}#duvidas): sessões, fuso horário e pagamento
 - [Contato](${base}#contato): formulário para iniciar a conversa no WhatsApp
+
+Sobre o processo: a psicoterapia é um acompanhamento construído com cada pessoa, no seu ritmo. Não há promessa de resultado nem prazo definido.
 
 Observação: a psicoterapia online não substitui atendimento de emergência. Em crise ou risco, procure o serviço de emergência de onde você está. No Brasil: SAMU 192 ou CVV 188.
 `;

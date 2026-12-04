@@ -12,9 +12,9 @@ export const talita = {
     note: "Dado publicado no site profissional anterior da Talita.",
   },
   hero: {
-    title: "Psicoterapia online para ansiedade, depressão e autoestima.",
+    title: "Psicoterapia online, em português, no seu tempo.",
     description:
-      "Sou psicóloga e atendo online, em português, quem vive no Brasil ou no exterior. Um espaço de escuta para cuidar da ansiedade, do desânimo, das relações e da forma como você se vê",
+      "Sou psicóloga e atendo online, em português, quem vive no Brasil ou no exterior. Um espaço de escuta para falar de ansiedade, desânimo, relações e da forma como você se vê, construído com você, sem pressa e sem fórmulas prontas",
     status: "provisorio" as ContentStatus,
   },
   about: {
@@ -92,7 +92,7 @@ export const approachConcepts = [
     title: "Elaboração",
     sides: 8,
     description:
-      "Construo com você novas formas de nomear e olhar para aquilo que antes parecia difícil de organizar",
+      "Aos poucos, buscamos juntos outras formas de nomear e olhar para aquilo que parecia difícil de organizar",
   },
   {
     title: "Sentido",
@@ -121,7 +121,7 @@ export const journey = [
   {
     title: "Iniciar o acompanhamento",
     description:
-      "Depois desse alinhamento, começamos o acompanhamento online, de onde você estiver",
+      "Começamos o acompanhamento online, de onde você estiver. O caminho se constrói sessão a sessão, e podemos revisar juntos como ele está sendo para você",
   },
 ] as const;
 

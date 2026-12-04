@@ -1,8 +1,13 @@
 export const faq = [
   {
-    question: "Em quais questões a psicoterapia com você pode ajudar?",
+    question: "Quais questões podem ser trabalhadas na psicoterapia com você?",
     answer:
       "Atendo principalmente pessoas que vivem ansiedade, depressão, dificuldades nos relacionamentos e questões de autoestima. Não trabalho com fórmulas prontas: no primeiro contato, conversamos sobre o que você está vivendo e se o meu trabalho faz sentido para você",
+  },
+  {
+    question: "Quanto tempo dura a psicoterapia?",
+    answer:
+      "Não existe um prazo definido. A psicoterapia é um acompanhamento construído aos poucos, no ritmo de cada pessoa, e não é possível prever tempo ou resultado. Ao longo do caminho, conversamos sobre como o processo está sendo para você e sobre a frequência dos encontros",
   },
   {
     question: "Posso fazer terapia com uma psicóloga brasileira morando fora do Brasil?",

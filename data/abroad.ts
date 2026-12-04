@@ -3,7 +3,7 @@ export const abroad = {
   kicker: "Para quem mora fora do Brasil",
   title: "Terapia em português para você que vive longe de casa",
   lead:
-    "Atendo online brasileiros que moram no exterior e buscam apoio para lidar com a saudade, a solidão, a ansiedade e a adaptação a um novo país. Você fala na sua língua, sem precisar traduzir o que sente",
+    "Atendo online brasileiros que moram no exterior e querem um espaço para falar da saudade, da solidão, da ansiedade e da adaptação a um novo país. Você fala na sua língua, sem precisar traduzir o que sente",
   facts: [
     {
       title: "Brasileiros no exterior",
@@ -27,7 +27,7 @@ export const abroad = {
     {
       title: "Ansiedade longe da rede de apoio",
       description:
-        "Para reconhecer o que dispara a ansiedade, entender o que o corpo comunica e buscar recursos para atravessar os momentos de crise",
+        "Para olhar com calma para o que desperta a ansiedade, escutar o que o corpo comunica e pensar juntos nos momentos mais difíceis, sem a sua rede por perto",
     },
     {
       title: "Cansaço de recomeçar em outro país",
