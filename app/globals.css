@@ -828,7 +828,6 @@ h3 {
 
 .hero-title__line:last-child {
   color: var(--plum);
-  margin-inline-start: clamp(0.5rem, 2.5vw, 2.75rem);
 }
 
 .hero-title__word {
@@ -3333,9 +3332,6 @@ h3 {
     white-space: normal;
   }
 
-  .hero-title__line:last-child {
-    margin-inline-start: 1rem;
-  }
 
   .hero-portrait {
     max-width: none;
@@ -3403,9 +3399,6 @@ h3 {
     white-space: normal;
   }
 
-  .hero-title__line:last-child {
-    margin-inline-start: 0;
-  }
 
   .hero__description {
     font-size: 1rem;
