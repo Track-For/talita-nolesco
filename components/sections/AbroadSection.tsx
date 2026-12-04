@@ -1,5 +1,5 @@
 import { Clock3, Globe2, MessagesSquare } from "lucide-react";
-import { MagneticLink } from "@/components/motion/MagneticLink";
+import { ShineLink } from "@/components/ui/ShineLink";
 import { abroad } from "@/data/abroad";
 
 type AbroadSectionProps = {
@@ -50,11 +50,11 @@ export function AbroadSection({ schedulingHref, whatsappHref }: AbroadSectionPro
         </div>
 
         <div className="abroad-actions" data-reveal>
-          <MagneticLink href={schedulingHref}>Ver horários no meu fuso</MagneticLink>
+          <ShineLink href={schedulingHref}>Ver horários no meu fuso</ShineLink>
           {whatsappHref ? (
-            <MagneticLink href={whatsappHref} variant="text">
+            <ShineLink href={whatsappHref} variant="text">
               Tirar dúvidas pelo WhatsApp
-            </MagneticLink>
+            </ShineLink>
           ) : null}
         </div>
       </div>

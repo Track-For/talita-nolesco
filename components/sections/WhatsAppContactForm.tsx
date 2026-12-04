@@ -1,5 +1,7 @@
 "use client";
 
+import { ButtonArrow } from "@/components/ui/ShineLink";
+import { useShineSpin } from "@/hooks/useShineSpin";
 import type { FormEvent } from "react";
 
 type WhatsAppContactFormProps = {
@@ -11,6 +13,8 @@ export function WhatsAppContactForm({
   displayPhone,
   whatsappNumber,
 }: WhatsAppContactFormProps) {
+  const { gradientRef, shineHandlers } = useShineSpin();
+
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
@@ -104,8 +108,16 @@ export function WhatsAppContactForm({
           Nada é enviado ou armazenado neste site. O WhatsApp abrirá em uma nova
           aba para você revisar a mensagem antes do envio
         </p>
-        <button className="button button--solid" type="submit">
-          <span>Abrir conversa no WhatsApp</span>
+        <button
+          className="button button--solid"
+          type="submit"
+          {...shineHandlers}
+        >
+          <span aria-hidden="true" className="button__shine" ref={gradientRef} />
+          <span className="button__content">
+            <span>Abrir conversa no WhatsApp</span>
+            <ButtonArrow />
+          </span>
         </button>
       </div>
 

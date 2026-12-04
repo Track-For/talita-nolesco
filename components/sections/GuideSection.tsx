@@ -1,6 +1,6 @@
 import Image from "next/image";
 import type { ContentStatus } from "@/data/talita";
-import { MagneticLink } from "@/components/motion/MagneticLink";
+import { ShineLink } from "@/components/ui/ShineLink";
 import ebookCover from "@/public/images/Ebook capa.png";
 
 type Guide = {
@@ -29,14 +29,14 @@ export function GuideSection({ guide }: { guide: Guide }) {
             Preparei este material para ajudar você a refletir sobre como a
             ansiedade pode aproximar o futuro da experiência presente
           </p>
-          <MagneticLink
+          <ShineLink
             href={guide.href}
             rel="noreferrer"
             target="_blank"
             variant="light"
           >
             Ler o e-book
-          </MagneticLink>
+          </ShineLink>
         </div>
 
         <a

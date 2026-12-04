@@ -10,7 +10,7 @@ import { PracticeResources } from "@/components/sections/PracticeResources";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { Header } from "@/components/layout/Header";
 import { CinemaHud } from "@/components/motion/CinemaHud";
-import { MagneticLink } from "@/components/motion/MagneticLink";
+import { ShineLink } from "@/components/ui/ShineLink";
 import { MotionOrchestrator } from "@/components/motion/MotionOrchestrator";
 import { OrganicThread } from "@/components/motion/OrganicThread";
 import { CinematicBridge } from "@/components/sections/CinematicBridge";
@@ -94,12 +94,12 @@ export default function Home() {
               {talita.hero.description}
             </p>
             <div className="hero__actions" data-hero-actions>
-              <MagneticLink href={talita.contact.schedulingHref}>
+              <ShineLink href={talita.contact.schedulingHref}>
                 Agendar atendimento
-              </MagneticLink>
-              <MagneticLink href="#sobre" variant="text">
+              </ShineLink>
+              <ShineLink href="#sobre" variant="text">
                 Sobre mim
-              </MagneticLink>
+              </ShineLink>
             </div>
           </div>
 
@@ -444,12 +444,12 @@ export default function Home() {
                 Onde quer que você esteja, converse comigo sobre começar a
                 psicoterapia online, em português
               </p>
-              <MagneticLink
+              <ShineLink
                 href={talita.contact.schedulingHref}
                 variant="light"
               >
                 Agendar atendimento online
-              </MagneticLink>
+              </ShineLink>
             </div>
           </section>
         </div>
