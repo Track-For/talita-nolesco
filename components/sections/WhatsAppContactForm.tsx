@@ -54,7 +54,7 @@ export function WhatsAppContactForm({
             id="contact-country"
             maxLength={60}
             name="country"
-            placeholder="Ex.: Portugal, Estados Unidos, Canadá"
+            placeholder="Ex.: Brasil, Portugal, Estados Unidos"
             type="text"
           />
         </div>
@@ -70,6 +70,9 @@ export function WhatsAppContactForm({
             </option>
             <option value="psicoterapia em grupo online">
               Psicoterapia em grupo online
+            </option>
+            <option value="supervisão clínica para recém-formados">
+              Supervisão clínica (para psicólogos)
             </option>
             <option value="conhecer melhor as modalidades">
               Quero conhecer as modalidades

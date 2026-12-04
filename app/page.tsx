@@ -1,4 +1,5 @@
 import Image, { getImageProps } from "next/image";
+import { AbroadSection } from "@/components/sections/AbroadSection";
 import { AudiencePanels } from "@/components/sections/AudiencePanels";
 import { ApproachJourney } from "@/components/sections/ApproachJourney";
 import { Footer } from "@/components/layout/Footer";
@@ -28,7 +29,7 @@ import talitaPensante from "@/public/images/optimized/talita-pensante-hq.webp";
 import talitaSorrindo from "@/public/images/optimized/talita-sorrindo-hq.webp";
 
 function HeroTitle() {
-  const lines = ["Psicoterapia online", "para brasileiras", "no exterior"];
+  const lines = ["Psicoterapia online", "para ansiedade,", "depressão e autoestima"];
 
   return (
     <h1>
@@ -192,8 +193,9 @@ export default function Home() {
                   lines={["Modalidades de", "atendimento online"]}
                 />
                 <p>
-                  Duas formas de acompanhamento online, em português, para você
-                  fazer terapia de onde estiver
+                  Psicoterapia individual e em grupo, em português, para você
+                  fazer terapia de onde estiver, e supervisão clínica para
+                  psicólogos em início de carreira
                 </p>
               </div>
 
@@ -239,9 +241,9 @@ export default function Home() {
               <div className="contact-form-intro" data-reveal>
                 <h2>Conte-me um pouco do que você procura</h2>
                 <p>
-                  Conte também em que país você mora, para combinarmos um
-                  horário que funcione no seu fuso. Você revisa tudo no WhatsApp
-                  antes de enviar
+                  Se você mora fora do Brasil, conte em que país está, para
+                  combinarmos um horário que funcione no seu fuso. Você revisa
+                  tudo no WhatsApp antes de enviar
                 </p>
               </div>
               <div data-reveal>
@@ -267,9 +269,9 @@ export default function Home() {
                 <div className="section-heading" data-reveal>
                   <h2>Para quem é este espaço?</h2>
                   <p>
-                    Para brasileiras que vivem fora do país. Não proponho uma
-                    lista de diagnósticos, mas pontos de partida possíveis para a
-                    nossa conversa
+                    Para quem atravessa ansiedade, depressão, dificuldades nas
+                    relações ou com a própria autoestima. Não são rótulos, mas
+                    pontos de partida possíveis para a nossa conversa
                   </p>
                 </div>
                 <AudiencePanels />
@@ -300,18 +302,22 @@ export default function Home() {
                 data-manifesto-copy
               >
                 <p className="manifesto" data-manifesto>
-                  Sua história é maior do que um momento difícil, e ela não
-                  ficou no Brasil quando você partiu. Há espaço para escutar o
-                  que você sente, na sua língua
+                  Sua história é maior do que um momento difícil. Há espaço
+                  para escutar o que você sente, no seu tempo e na sua língua
                 </p>
                 <p className="manifesto-note">
-                  Entre sentir e florescer existe um caminho que não precisa ser
-                  percorrido sozinha, mesmo longe de casa
+                  Entre sentir e florescer existe um caminho que você não
+                  precisa percorrer sem companhia, perto ou longe de casa
                 </p>
               </div>
             </section>
 
           </div>
+
+          <AbroadSection
+            schedulingHref={talita.contact.schedulingHref}
+            whatsappHref={talita.contact.href}
+          />
 
           <CinematicBridge />
 

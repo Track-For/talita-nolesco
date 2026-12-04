@@ -2,8 +2,8 @@ import type { CSSProperties } from "react";
 import type { SocialLink } from "@/data/socials";
 
 const highlights = {
-  facebook: "#9eacd0",
-  instagram: "#df8da5",
+  facebook: "#c5d0da",
+  instagram: "#eaaa00",
   linkedin: "#b8a8d1",
 } as const;
 

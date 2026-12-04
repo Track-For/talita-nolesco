@@ -1,8 +1,13 @@
 export const faq = [
   {
+    question: "Em quais questões a psicoterapia com você pode ajudar?",
+    answer:
+      "Atendo principalmente pessoas que vivem ansiedade, depressão, dificuldades nos relacionamentos e questões de autoestima. Não trabalho com fórmulas prontas: no primeiro contato, conversamos sobre o que você está vivendo e se o meu trabalho faz sentido para você",
+  },
+  {
     question: "Posso fazer terapia com uma psicóloga brasileira morando fora do Brasil?",
     answer:
-      "Sim. Atendo online, em português, mulheres brasileiras que vivem em outros países. Sou psicóloga com registro no Conselho Regional de Psicologia de São Paulo (CRP 06/144100), e o atendimento online segue as normas do Conselho Federal de Psicologia",
+      "Sim. Atendo online, em português, brasileiros que vivem em outros países. Sou psicóloga com registro no Conselho Regional de Psicologia de São Paulo (CRP 06/144100), e o atendimento online segue as normas do Conselho Federal de Psicologia",
   },
   {
     question: "Por que fazer terapia em português se eu já falo a língua do país?",
@@ -17,10 +22,10 @@ export const faq = [
   {
     question: "Como fica o horário com a diferença de fuso?",
     answer:
-      "Combinamos o horário considerando o fuso do país onde você mora. Você pode consultar os horários disponíveis na agenda online ou me perguntar pelo WhatsApp",
+      "A agenda online mostra os horários disponíveis no fuso do seu dispositivo, e você escolhe o que funciona na sua rotina. Se preferir, me pergunte pelo WhatsApp",
   },
   {
-    question: "Como é feito o pagamento para quem mora no exterior?",
+    question: "Como é feito o pagamento, inclusive para quem mora no exterior?",
     answer:
       "Informo os valores e as formas de pagamento no primeiro contato pelo WhatsApp, de acordo com a modalidade escolhida",
   },
@@ -30,9 +35,14 @@ export const faq = [
       "No individual, dedico o encontro à sua experiência. No grupo, conduzo uma proposta coletiva. Informo os temas, a composição e a abertura de novas turmas durante o nosso contato",
   },
   {
+    question: "Como funciona a supervisão para psicólogos recém-formados?",
+    answer:
+      "A supervisão é um espaço online para discutir casos, manejo clínico e as dúvidas do início da prática. Formato, frequência e valores são combinados no primeiro contato pelo WhatsApp",
+  },
+  {
     question: "A terapia online serve para situações de emergência?",
     answer:
-      "Não. A psicoterapia online não substitui o atendimento de urgência. Em uma situação de crise ou risco, procure imediatamente o serviço de emergência do país onde você está",
+      "Não. A psicoterapia online não substitui o atendimento de urgência. Em uma situação de crise ou risco, procure imediatamente o serviço de emergência de onde você está. No Brasil, ligue para o SAMU (192) ou para o CVV (188)",
   },
   {
     question: "Como são tratados meus dados neste site?",

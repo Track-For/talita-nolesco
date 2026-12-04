@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
 import "./globals.css";
-import { allowIndexing, seo, siteUrl } from "@/lib/seo";
+import { allowIndexing, homeUrl, site } from "@/lib/site";
 
 const manrope = Manrope({
   variable: "--font-manrope",
@@ -17,23 +17,24 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  ...(siteUrl ? { metadataBase: new URL(siteUrl), alternates: { canonical: "/" } } : {}),
-  title: seo.title,
-  description: seo.description,
-  applicationName: "Talita F. Nolasco",
-  authors: [{ name: "Talita F. Nolasco" }],
-  keywords: seo.keywords,
+  ...(homeUrl && { metadataBase: new URL(homeUrl), alternates: { canonical: homeUrl } }),
+  ...(site.googleVerification && { verification: { google: site.googleVerification } }),
+  title: site.title,
+  description: site.description,
+  applicationName: site.name,
+  authors: [{ name: site.name }],
   openGraph: {
-    title: seo.title,
-    description: seo.description,
-    siteName: "Talita F. Nolasco",
-    locale: "pt_BR",
+    title: site.title,
+    description: site.description,
+    siteName: site.name,
+    locale: site.locale,
+    url: homeUrl,
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: seo.title,
-    description: seo.description,
+    title: site.title,
+    description: site.description,
   },
   robots: allowIndexing
     ? { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 }
@@ -42,7 +43,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html className={`${manrope.variable} ${cormorant.variable}`} lang="pt-BR">
+    <html className={`${manrope.variable} ${cormorant.variable}`} lang={site.language}>
       <body>{children}</body>
     </html>
   );

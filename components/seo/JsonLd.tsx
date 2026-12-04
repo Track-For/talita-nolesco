@@ -1,4 +1,4 @@
-import { buildJsonLd } from "@/lib/seo";
+import { buildJsonLd } from "@/lib/structured-data";
 
 export function JsonLd() {
   const json = JSON.stringify(buildJsonLd()).replace(/</g, "\\u003c");

@@ -124,9 +124,9 @@ const fieldFragmentShader = `
 
   void main() {
     vec3 deepPlum = vec3(0.094, 0.078, 0.137);
-    vec3 ivory = vec3(0.969, 0.945, 0.906);
-    vec3 paleStone = vec3(0.825, 0.805, 0.842);
-    vec3 paleLavender = vec3(0.662, 0.609, 0.714);
+    vec3 ivory = vec3(0.969, 0.961, 0.945);
+    vec3 paleStone = vec3(0.867, 0.890, 0.910);
+    vec3 softGold = vec3(0.851, 0.690, 0.302);
     vec3 mutedPlum = vec3(0.369, 0.314, 0.454);
 
     float trailValue = texture2D(uTrail, vUv).r;
@@ -158,10 +158,10 @@ const fieldFragmentShader = `
     vec3 topography = mix(ivory, paleStone, alternatingBand);
     topography = mix(
       topography,
-      paleLavender,
+      softGold,
       step(1.5, broadBand) * 0.42
     );
-    topography = mix(topography, paleLavender, softShape * 0.12);
+    topography = mix(topography, softGold, softShape * 0.12);
     topography = mix(topography, mutedPlum, contourLine * 0.22);
 
     vec3 color = mix(deepPlum, topography, reveal * 0.92);

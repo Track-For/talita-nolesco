@@ -53,8 +53,8 @@ export function ApproachJourney() {
             Em meu trabalho, construo um percurso de presença e elaboração
             inspirado pela Logoterapia e pela Análise Existencial. Acompanho
             cada processo em seu próprio ritmo, sem uma sequência rígida ou
-            respostas prontas, e considero o que muda quando a vida acontece em
-            outro país, em outra língua e longe de quem você ama
+            respostas prontas, e considero o contexto em que a sua vida
+            acontece, aqui ou em outro país
           </p>
         </div>
 
