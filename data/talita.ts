@@ -19,10 +19,12 @@ export const talita = {
   },
   about: {
     title: "Minha trajetória é dedicada à escuta e ao cuidado.",
-    paragraphs: [
-      "Sou formada em Psicologia pela Universidade Católica de Santos e construí minha trajetória profissional em diferentes espaços de cuidado, incluindo minha atuação no CAPS e a facilitação de grupos",
-      "Meus estudos em Logoterapia e Análise Existencial ampliam minha prática, atenta à história, aos vínculos, às escolhas e aos sentidos que cada pessoa constrói ao longo da vida",
-      "Hoje atendo online, em atendimento individual e em grupo, pessoas no Brasil e brasileiros que moram em outros países. Também acompanho psicólogos recém-formados em supervisão clínica, no começo da prática",
+    topics: [
+      "Psicóloga clínica, com registro no CRP 06/144100",
+      "Atendimento online, individual e em grupo",
+      "Para quem vive no Brasil e para brasileiros que moram no exterior",
+      "Escuta atenta à história, aos vínculos, às escolhas e aos sentidos de cada pessoa",
+      "Supervisão clínica para psicólogos recém-formados, no começo da prática",
     ],
     status: "provisorio" as ContentStatus,
   },

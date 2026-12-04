@@ -818,8 +818,9 @@ h3 {
 .hero-title__word {
   display: inline-block;
   overflow: hidden;
-  padding-block: 0.1em;
-  margin-block: -0.1em;
+  /* Folga para acentos e descendentes da Cormorant não serem cortados pela máscara. */
+  padding-block: 0.3em 0.24em;
+  margin-block: -0.3em -0.24em;
   vertical-align: top;
 }
 
@@ -1210,6 +1211,37 @@ h3 {
 .about-intro > p:not(.section-kicker, .validation-note) {
   max-width: 58ch;
   color: var(--ink-muted);
+}
+
+.about-topics {
+  display: grid;
+  max-width: 52ch;
+  gap: 0.15rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-topics li {
+  position: relative;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-muted);
+  padding: 0.85rem 0 0.85rem 1.6rem;
+}
+
+.about-topics li:last-child {
+  border-bottom: 0;
+}
+
+.about-topics li::before {
+  position: absolute;
+  top: 1.45rem;
+  left: 0.2rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--gold);
+  content: "";
 }
 
 .about-portrait {
