@@ -2669,6 +2669,30 @@ h3 {
   color: var(--ink-muted);
 }
 
+.whatsapp-float {
+  position: fixed;
+  right: calc(clamp(16px, 3vw, 32px) + env(safe-area-inset-right));
+  bottom: calc(clamp(16px, 3vw, 32px) + env(safe-area-inset-bottom));
+  z-index: 35;
+  display: grid;
+  width: 56px;
+  height: 56px;
+  place-items: center;
+  border-radius: 50%;
+  background: #117a43;
+  color: #fff;
+  box-shadow: 0 6px 20px rgb(0 0 0 / 24%);
+}
+
+.whatsapp-float:hover {
+  background: #0c6336;
+}
+
+.whatsapp-float:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -5px;
+}
+
 .whatsapp-form {
   border: 1px solid color-mix(in srgb, var(--plum) 18%, transparent);
   border-radius: var(--radius-card);

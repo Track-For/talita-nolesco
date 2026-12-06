@@ -11,6 +11,7 @@ export function Header() {
   const [open, setOpen] = useState(false);
   const [tone, setTone] = useState<"light" | "dark">("light");
   const dialog = useRef<HTMLDialogElement>(null);
+  const whatsappHref = talita.contact.href;
 
   useEffect(() => {
     const sentinel = document.querySelector("[data-header-threshold]");
@@ -87,11 +88,13 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="header-action">
-          <ShineLink href={talita.contact.schedulingHref} variant="outline">
-            Agendar atendimento
-          </ShineLink>
-        </div>
+        {whatsappHref && (
+          <div className="header-action">
+            <ShineLink href={whatsappHref} rel="noopener noreferrer" target="_blank" variant="outline">
+              Falar pelo WhatsApp
+            </ShineLink>
+          </div>
+        )}
 
         <button
           aria-controls="mobile-menu"
@@ -138,6 +141,11 @@ export function Header() {
             </a>
           ))}
         </nav>
+        {whatsappHref && (
+          <ShineLink href={whatsappHref} onClick={closeMenu} rel="noopener noreferrer" target="_blank" variant="outline">
+            Falar pelo WhatsApp
+          </ShineLink>
+        )}
         <p>Psicoterapia individual e em grupo, em formato online.</p>
       </dialog>
     </header>
