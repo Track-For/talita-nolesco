@@ -1,10 +1,18 @@
 # Pendências antes de publicação
 
+## Reposicionamento após reunião com a Talita (2026-12-04)
+
+- Objetivo do site: captar clientes para atendimento terapêutico individual e em grupo. Temas: ansiedade, depressão, relacionamentos e autoestima. Novo serviço: supervisão clínica para psicólogos recém-formados. Quem mora fora tem seção própria (`#exterior`), com copy na linha da Viviane Barbosa.
+- O contato começa pelo WhatsApp. O horário é marcado após a confirmação do pagamento.
+- Confirmar com a Talita: a supervisão é individual, em grupo ou as duas? Qual a duração, a frequência e o valor? O link da agenda serve também para a supervisão?
+- O site deixou de falar só com mulheres e passou a usar linguagem neutra. Confirmar se o foco em mulheres continua.
+- Talita aprovar o novo hero ("Psicoterapia online para ansiedade, depressão e autoestima"), os temas de "Para quem é", a seção do exterior e as novas perguntas do FAQ.
+
 ## Novo posicionamento: brasileiras no exterior (2026-11-30)
 
-- Talita aprovar a nova copy (hero, "Para quem é", FAQ e CTAs). Versão de revisão no vault da Track For: `copyright/Talita Nolasco/`.
+- (Substituído pela reunião de 2026-12-04) Talita aprovar a copy anterior (hero, "Para quem é", FAQ e CTAs). Versão de revisão no vault da Track For: `copyright/Talita Nolasco/`.
 - Confirmar no texto oficial da Resolução CFP 9/2024 as regras para atender quem mora fora do Brasil e se a lei do país da paciente exige algo.
-- Confirmar: a agenda (corpora.bio) mostra horários no fuso da paciente? Quais são as formas de pagamento para quem mora fora (Pix, Wise, PayPal, cartão internacional)?
+- Confirmar quais são as formas de pagamento para quem mora fora (Pix, Wise, PayPal, cartão internacional)?
 - Confirmar se o grupo online é só para brasileiras no exterior. Se for, dizer isso no card do grupo.
 - Ligar a indexação: definir `NEXT_PUBLIC_SITE_URL` (domínio oficial) e `NEXT_PUBLIC_ALLOW_INDEXING=true`. Sem essas variáveis, o site continua `noindex` e com o robots bloqueando tudo.
 - Tracking (GTM, GA4, consentimento e conversão de WhatsApp) ainda não existe. Próximo passo: `/tracking-gtm`.

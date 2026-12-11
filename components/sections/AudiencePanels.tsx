@@ -6,20 +6,20 @@ import talitaPensante from "@/public/images/optimized/talita-pensante-hq.webp";
 
 const panels = [
   {
-    title: "Quando a saudade pesa",
-    text: "Para quem sente falta da família, dos amigos e do jeito de casa, e às vezes se sente dividida entre dois lugares",
+    title: "Quando a ansiedade toma conta",
+    text: "Para quem vive com a cabeça acelerada, com preocupações que não param e com o corpo sempre em alerta.",
   },
   {
-    title: "Quando a adaptação cansa",
-    text: "Para conversar sobre língua, trabalho, burocracia e a sensação de recomeçar do zero em outro país",
+    title: "Quando o desânimo se instala",
+    text: "Para quem perdeu a vontade, sente um vazio difícil de explicar ou percebe que a tristeza tem ficado por mais tempo.",
   },
   {
-    title: "Quando a solidão e a ansiedade aparecem",
-    text: "Para quem está longe da rede de apoio e precisa de um espaço só seu para falar de preocupações e sobrecarga",
+    title: "Quando as relações pesam",
+    text: "Para falar dos conflitos no casal, na família e nas amizades, e dos padrões que se repetem nas suas relações.",
   },
   {
-    title: "Quando as relações mudam",
-    text: "Para elaborar o que muda no casal, na maternidade e nos vínculos com quem ficou no Brasil, sem fórmulas simples",
+    title: "Quando a autoestima fica frágil",
+    text: "Para quem se cobra demais, se compara o tempo todo ou tem dificuldade de reconhecer o próprio valor.",
   },
 ] as const;
 

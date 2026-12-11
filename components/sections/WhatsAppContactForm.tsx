@@ -1,5 +1,7 @@
 "use client";
 
+import { ButtonArrow } from "@/components/ui/ShineLink";
+import { useShineSpin } from "@/hooks/useShineSpin";
 import type { FormEvent } from "react";
 
 type WhatsAppContactFormProps = {
@@ -11,6 +13,8 @@ export function WhatsAppContactForm({
   displayPhone,
   whatsappNumber,
 }: WhatsAppContactFormProps) {
+  const { gradientRef, shineHandlers } = useShineSpin();
+
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
@@ -54,7 +58,7 @@ export function WhatsAppContactForm({
             id="contact-country"
             maxLength={60}
             name="country"
-            placeholder="Ex.: Portugal, Estados Unidos, Canadá"
+            placeholder="Ex.: Brasil, Portugal, Estados Unidos"
             type="text"
           />
         </div>
@@ -70,6 +74,9 @@ export function WhatsAppContactForm({
             </option>
             <option value="psicoterapia em grupo online">
               Psicoterapia em grupo online
+            </option>
+            <option value="supervisão clínica para recém-formados">
+              Supervisão clínica (para psicólogos)
             </option>
             <option value="conhecer melhor as modalidades">
               Quero conhecer as modalidades
@@ -101,8 +108,16 @@ export function WhatsAppContactForm({
           Nada é enviado ou armazenado neste site. O WhatsApp abrirá em uma nova
           aba para você revisar a mensagem antes do envio
         </p>
-        <button className="button button--solid" type="submit">
-          <span>Abrir conversa no WhatsApp</span>
+        <button
+          className="button button--solid"
+          type="submit"
+          {...shineHandlers}
+        >
+          <span aria-hidden="true" className="button__shine" ref={gradientRef} />
+          <span className="button__content">
+            <span>Abrir conversa no WhatsApp</span>
+            <ButtonArrow />
+          </span>
         </button>
       </div>
 

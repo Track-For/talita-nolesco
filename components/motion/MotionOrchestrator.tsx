@@ -377,88 +377,10 @@ export function MotionOrchestrator({ children }: { children: ReactNode }) {
         const progressFill = scope.querySelector<HTMLElement>(
           "[data-cinema-progress-fill]",
         );
-        const progressLabel = scope.querySelector<HTMLElement>(
-          "[data-cinema-progress-label]",
-        );
-        const progressCurrent = scope.querySelector<HTMLElement>(
-          "[data-cinema-current]",
-        );
-        const progressTotal = scope.querySelector<HTMLElement>(
-          "[data-cinema-total]",
-        );
-        const progressValue = scope.querySelector<HTMLElement>(
-          "[data-cinema-progress-value]",
-        );
-        const progressHud = scope.querySelector<HTMLElement>(".cinema-hud");
-
-        const chapters = gsap.utils.toArray<HTMLElement>(
-          "[data-chapter-label]:not([data-chapter-proxy])",
-          scope,
-        );
-        const chapterRegions = gsap.utils.toArray<HTMLElement>(
-          "[data-chapter-label]",
-          scope,
-        );
-        const toneSections = gsap.utils.toArray<HTMLElement>(
-          "[data-header-tone]",
-          scope,
-        );
-
-        if (progressTotal) {
-          progressTotal.textContent = String(chapters.length).padStart(2, "0");
-        }
-
-        const activateChapter = (active: HTMLElement) => {
-          if (progressLabel) {
-            progressLabel.textContent = active.dataset.chapterLabel ?? "";
-          }
-          if (progressCurrent) {
-            progressCurrent.textContent = active.dataset.chapterIndex ?? "";
-          }
-        };
-
-        const activateTone = (active: HTMLElement) => {
-          if (!progressHud) return;
-          progressHud.dataset.tone =
-            active.dataset.headerTone === "dark" ? "dark" : "light";
-        };
-
-        if (chapters[0]) activateChapter(chapters[0]);
-        chapterRegions.forEach((chapter) => {
-          ScrollTrigger.create({
-            trigger: chapter,
-            start: "top 52%",
-            end: "bottom 52%",
-            onToggle: (self) => {
-              if (self.isActive) activateChapter(chapter);
-            },
-          });
-        });
-
-        if (toneSections[0]) activateTone(toneSections[0]);
-        toneSections.forEach((section) => {
-          ScrollTrigger.create({
-            trigger: section,
-            start: "top 52%",
-            end: "bottom 52%",
-            onToggle: (self) => {
-              if (self.isActive) activateTone(section);
-            },
-          });
-        });
-
         if (progressFill) {
-          gsap.set(progressFill, { scaleY: 0, transformOrigin: "top" });
-          const setProgress = gsap.quickSetter(progressFill, "scaleY");
-          let lastPercentage = -1;
-          const renderProgress = (progress: number) => {
-            setProgress(progress);
-            const percentage = Math.round(progress * 100);
-            if (progressValue && percentage !== lastPercentage) {
-              progressValue.textContent = `${percentage}%`;
-              lastPercentage = percentage;
-            }
-          };
+          gsap.set(progressFill, { scaleX: 0, transformOrigin: "left center" });
+          const setProgress = gsap.quickSetter(progressFill, "scaleX");
+          const renderProgress = (progress: number) => setProgress(progress);
 
           ScrollTrigger.create({
             start: 0,
@@ -552,15 +474,8 @@ export function MotionOrchestrator({ children }: { children: ReactNode }) {
               if (nextStage === activeTransitionStage) return;
               activeTransitionStage = nextStage;
 
-              if (nextStage === "audience") {
-                activateChapter(audienceSection);
-              } else {
-                activateChapter(manifestoSection);
-              }
-
               const tone = nextStage === "manifesto" ? "dark" : "light";
               if (siteHeader) siteHeader.dataset.tone = tone;
-              if (progressHud) progressHud.dataset.tone = tone;
             };
 
             const audienceSentirTimeline = gsap.timeline({
