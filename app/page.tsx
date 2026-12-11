@@ -81,11 +81,11 @@ export default function Home() {
         >
           <span data-header-threshold className="header-threshold" />
           <div className="hero__ornament" aria-hidden="true" />
-          <p className="hero__chapter" data-hero-chapter>
-            <span>01</span>
-            <span>O primeiro encontro</span>
-          </p>
           <div className="hero__copy">
+            <p className="hero__chapter" data-hero-chapter>
+              <span>01</span>
+              <span>O primeiro encontro</span>
+            </p>
             <p className="eyebrow" data-hero-meta>
               Talita F. Nolasco · Psicóloga · CRP {talita.crp.value}
             </p>
