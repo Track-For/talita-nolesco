@@ -14,11 +14,11 @@ ${talita.name} é psicóloga (CRP ${talita.crp.value}) e atende online, em portu
 
 ## Para quem é
 - Ansiedade, depressão, dificuldades nos relacionamentos e autoestima
-- Brasileiros que moram fora do Brasil e querem fazer terapia em português: saudade, solidão, não pertencimento e adaptação a outro país. A agenda online mostra os horários no fuso de quem acessa
+- Brasileiros que moram fora do Brasil e querem fazer terapia em português: saudade, solidão, não pertencimento e adaptação a outro país
 - Psicólogos recém-formados que buscam supervisão clínica
 
 ## Modalidades
-${visibleServices.map((s) => `- ${s.title}: ${s.summary}. ${s.features.join("; ")}.`).join("\n")}
+${visibleServices.map((s) => `- ${s.title}: ${s.summary} ${s.features.join("; ")}.`).join("\n")}
 
 ## Perguntas frequentes
 ${faq.map((f) => `### ${f.question}\n${f.answer}`).join("\n\n")}
@@ -26,7 +26,7 @@ ${faq.map((f) => `### ${f.question}\n${f.answer}`).join("\n\n")}
 ## Contato
 - WhatsApp: ${talita.contact.displayPhone} (https://wa.me/${talita.contact.whatsappNumber})
 - E-mail: ${talita.contact.email}
-- Agenda online: ${talita.contact.schedulingHref}
+- Agendamento: o horário é marcado após a confirmação do pagamento
 ${socialLinks.map((s) => `- ${s.label}: ${s.href}`).join("\n")}
 
 ## Seções do site

@@ -77,7 +77,7 @@ export function buildJsonLd() {
         availableChannel: {
           "@type": "ServiceChannel",
           availableLanguage: language,
-          serviceUrl: talita.contact.schedulingHref,
+          serviceUrl: homeUrl && id("contato"),
         },
         hasOfferCatalog: {
           "@type": "OfferCatalog",
@@ -87,7 +87,7 @@ export function buildJsonLd() {
             itemOffered: {
               "@type": "Service",
               name: service.title,
-              description: `${service.summary}. ${service.detail}.`,
+              description: `${service.summary} ${service.detail}`,
               provider: ref("talita"),
             },
           })),

@@ -50,11 +50,10 @@ export function ApproachJourney() {
             </HighlightedText>
           </h2>
           <p>
-            Em meu trabalho, construo um percurso de presença e elaboração
-            inspirado pela Logoterapia e pela Análise Existencial. Acompanho
-            cada processo em seu próprio ritmo, sem uma sequência rígida ou
-            respostas prontas, e considero o contexto em que a sua vida
-            acontece, aqui ou em outro país
+            Meu trabalho se apoia na Logoterapia e na Análise Existencial.
+            Cada processo é construído junto com você, respeitando sua
+            história, seu tempo e o lugar onde a sua vida acontece, aqui ou em
+            outro país. Sem sequências rígidas e sem respostas prontas.
           </p>
         </div>
 

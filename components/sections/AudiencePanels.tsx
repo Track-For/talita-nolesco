@@ -7,19 +7,19 @@ import talitaPensante from "@/public/images/optimized/talita-pensante-hq.webp";
 const panels = [
   {
     title: "Quando a ansiedade toma conta",
-    text: "Para quem vive com a cabeça acelerada, preocupações que não param e um corpo que parece sempre em alerta",
+    text: "Para quem vive com a cabeça acelerada, com preocupações que não param e com o corpo sempre em alerta.",
   },
   {
     title: "Quando o desânimo se instala",
-    text: "Para quem perdeu a vontade, sente um vazio difícil de explicar ou percebe que a tristeza tem ficado por mais tempo",
+    text: "Para quem perdeu a vontade, sente um vazio difícil de explicar ou percebe que a tristeza tem ficado por mais tempo.",
   },
   {
     title: "Quando as relações pesam",
-    text: "Para olhar para conflitos no casal, na família e nas amizades, e para padrões que se repetem nos vínculos",
+    text: "Para falar dos conflitos no casal, na família e nas amizades, e dos padrões que se repetem nas suas relações.",
   },
   {
     title: "Quando a autoestima fica frágil",
-    text: "Para quem se cobra demais, se compara o tempo todo ou tem dificuldade de reconhecer o próprio valor",
+    text: "Para quem se cobra demais, se compara o tempo todo ou tem dificuldade de reconhecer o próprio valor.",
   },
 ] as const;
 

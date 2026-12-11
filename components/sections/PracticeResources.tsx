@@ -1,12 +1,10 @@
 import { CalendarDays, ExternalLink, ListChecks } from "lucide-react";
 
 type PracticeResourcesProps = {
-  schedulingHref: string;
   temperamentTestHref: string;
 };
 
 export function PracticeResources({
-  schedulingHref,
   temperamentTestHref,
 }: PracticeResourcesProps) {
   return (
@@ -21,8 +19,7 @@ export function PracticeResources({
           <p className="section-kicker">Recursos e próximos passos</p>
           <h2>Continue no seu ritmo</h2>
           <p>
-            Acesse um material de autoconhecimento ou consulte diretamente
-            minha agenda de atendimento online
+            Aqui você encontra um material de autoconhecimento e pode falar comigo sobre o atendimento online.
           </p>
         </div>
 
@@ -38,26 +35,23 @@ export function PracticeResources({
             <span>
               <strong>Teste de temperamento</strong>
               <small>
-                Material externo de autoconhecimento. Não substitui avaliação
-                psicológica
+                Material externo de autoconhecimento. Não substitui uma
+                avaliação psicológica.
               </small>
             </span>
             <ExternalLink aria-hidden="true" strokeWidth={1.55} />
           </a>
 
           <a
-            href={schedulingHref}
-            rel="noreferrer"
-            target="_blank"
+            href="#contato"
           >
             <span className="resources-link__icon" aria-hidden="true">
               <CalendarDays strokeWidth={1.55} />
             </span>
             <span>
-              <strong>Agendamento online</strong>
-              <small>Consulte a agenda e escolha um horário disponível</small>
+              <strong>Informações sobre o atendimento</strong>
+              <small>Converse comigo sobre o atendimento e o pagamento</small>
             </span>
-            <ExternalLink aria-hidden="true" strokeWidth={1.55} />
           </a>
         </div>
       </div>

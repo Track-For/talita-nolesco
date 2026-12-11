@@ -90,12 +90,14 @@ export default function Home() {
               Talita F. Nolasco · Psicóloga · CRP {talita.crp.value}
             </p>
             <HeroTitle />
-            <p className="hero__description" data-hero-meta>
-              {talita.hero.description}
-            </p>
+            <div className="hero__description" data-hero-meta>
+              {talita.hero.paragraphs.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </div>
             <div className="hero__actions" data-hero-actions>
-              <ShineLink href={talita.contact.schedulingHref}>
-                Agendar atendimento
+              <ShineLink href="#contato">
+                Solicitar informações
               </ShineLink>
               <ShineLink href="#sobre" variant="text">
                 Sobre mim
@@ -195,9 +197,10 @@ export default function Home() {
                   lines={["Modalidades de", "atendimento online"]}
                 />
                 <p>
-                  Psicoterapia individual e em grupo, em português, para você
-                  fazer terapia de onde estiver, e supervisão clínica para
-                  psicólogos em início de carreira
+                  Atendo online, em português, de forma individual ou em grupo,
+                  para que você possa fazer terapia de onde estiver. Também
+                  ofereço supervisão clínica para psicólogos em início de
+                  carreira.
                 </p>
               </div>
 
@@ -223,7 +226,7 @@ export default function Home() {
                           <li key={feature}>{feature}</li>
                         ))}
                       </ul>
-                      <a href={talita.contact.schedulingHref}>Ver agenda</a>
+                      <a href="#contato">Solicitar informações</a>
                     </div>
                     <span className="service-panel__shape" aria-hidden="true" />
                   </article>
@@ -243,9 +246,10 @@ export default function Home() {
               <div className="contact-form-intro" data-reveal>
                 <h2>Conte-me um pouco do que você procura</h2>
                 <p>
-                  Se você mora fora do Brasil, conte em que país está, para
-                  combinarmos um horário que funcione no seu fuso. Você revisa
-                  tudo no WhatsApp antes de enviar
+                  Escreva do seu jeito, com as suas palavras. Se você mora fora
+                  do Brasil, me conte em que país está, para combinarmos um
+                  horário no seu fuso. Você revisa a mensagem no WhatsApp antes
+                  de enviar, e o horário é marcado após a confirmação do Pix.
                 </p>
               </div>
               <div data-reveal>
@@ -271,9 +275,10 @@ export default function Home() {
                 <div className="section-heading" data-reveal>
                   <h2>Para quem é este espaço?</h2>
                   <p>
-                    Para quem atravessa ansiedade, depressão, dificuldades nas
-                    relações ou com a própria autoestima. Não são rótulos, mas
-                    pontos de partida possíveis para a nossa conversa
+                    Para quem está passando por ansiedades, desânimos,
+                    dificuldades nas relações ou momentos em que a autoestima
+                    fica abalada. Não são rótulos, são pontos de partida para a
+                    nossa conversa.
                   </p>
                 </div>
                 <AudiencePanels />
@@ -304,13 +309,13 @@ export default function Home() {
                 data-manifesto-copy
               >
                 <p className="manifesto" data-manifesto>
-                  Sua história é maior do que um momento difícil. Há espaço
-                  para escutar o que você sente, no seu tempo e na sua língua
+                  Sua história é maior do que um momento difícil. Aqui, você
+                  pode falar do que sente no seu tempo e na sua língua.
                 </p>
                 <p className="manifesto-note">
-                  Entre sentir e florescer existe um caminho, com o tempo de
-                  cada um. Você não precisa percorrê-lo sem companhia, perto
-                  ou longe de casa
+                  Entre sentir e florescer existe um caminho, e cada pessoa tem
+                  o seu tempo. Você não precisa percorrê-lo sem companhia, perto
+                  ou longe de casa.
                 </p>
               </div>
             </section>
@@ -318,7 +323,6 @@ export default function Home() {
           </div>
 
           <AbroadSection
-            schedulingHref={talita.contact.schedulingHref}
             whatsappHref={talita.contact.href}
           />
 
@@ -346,8 +350,8 @@ export default function Home() {
                   </HighlightedText>
                 </h2>
                 <p>
-                  Antes de começar, combinamos cada etapa com calma, para que
-                  você saiba como o acompanhamento funciona
+                  Antes de começar, conversamos com calma sobre cada etapa, para
+                  que você saiba como o atendimento funciona.
                 </p>
               </div>
               <div className="journey-cards">
@@ -369,7 +373,6 @@ export default function Home() {
           </section>
 
           <PracticeResources
-            schedulingHref={talita.contact.schedulingHref}
             temperamentTestHref={talita.resources.temperamentTestHref}
           />
 
@@ -391,8 +394,8 @@ export default function Home() {
                   </HighlightedText>
                 </h2>
                 <p>
-                  Reuni informações para você compreender as modalidades e dar
-                  o próximo passo com mais segurança
+                  Reuni aqui as dúvidas mais comuns, para que você possa decidir
+                  o próximo passo com tranquilidade.
                 </p>
               </div>
               <FaqAccordion items={faq} />
@@ -427,14 +430,14 @@ export default function Home() {
                 lines={["Sua história merece", "um espaço de escuta"]}
               />
               <p className="contact-section__lead">
-                Onde quer que você esteja, converse comigo sobre começar a
-                psicoterapia online, em português
+                Onde quer que você esteja, pode me chamar para conversar sobre
+                começar a psicoterapia online, em português.
               </p>
               <ShineLink
-                href={talita.contact.schedulingHref}
+                href="#contato"
                 variant="light"
               >
-                Agendar atendimento online
+                Solicitar informações
               </ShineLink>
             </div>
           </section>

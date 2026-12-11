@@ -15,9 +15,9 @@ export const visibleServices: Service[] = [
     slug: "individual-online",
     modality: "Atendimento individual",
     title: "Psicoterapia individual online",
-    summary: "Um encontro reservado, em português, para olharmos com atenção para a sua experiência",
+    summary: "Um encontro reservado, em português, para falar de você com tempo e atenção.",
     detail:
-      "Construo o acompanhamento em diálogo com você, com escuta dedicada às emoções, relações, escolhas e questões que fazem parte da sua história",
+      "O acompanhamento é construído junto com você, com escuta para suas emoções, suas relações, suas escolhas e tudo o que faz parte da sua história.",
     features: [
       "Ansiedade, depressão, relacionamentos e autoestima",
       "Sessões online, em português, no Brasil ou no exterior",
@@ -29,9 +29,9 @@ export const visibleServices: Service[] = [
     slug: "grupo-online",
     modality: "Atendimento em grupo",
     title: "Psicoterapia em grupo online",
-    summary: "Um espaço coletivo que conduzo para experiências que podem encontrar ressonância",
+    summary: "Um espaço coletivo de escuta, onde experiências parecidas podem ser compartilhadas.",
     detail:
-      "Proponho um contexto coletivo de cuidado no qual conduzo a escuta e as trocas com atenção ao percurso de cada participante",
+      "Conduzo os encontros com cuidado, para que as trocas aconteçam respeitando o tempo e a história de cada participante.",
     features: [
       "Encontros coletivos online, em português",
       "Mediação feita por mim",
@@ -43,9 +43,9 @@ export const visibleServices: Service[] = [
     slug: "supervisao-clinica",
     modality: "Para psicólogos",
     title: "Supervisão clínica para recém-formados",
-    summary: "Um espaço para você pensar a clínica com segurança nos primeiros anos de atendimento",
+    summary: "Um espaço para você pensar a clínica com mais segurança nos primeiros anos de atendimento.",
     detail:
-      "Acompanho psicólogos em início de carreira na discussão de casos, no manejo clínico e nas dúvidas que surgem quando a prática deixa de ser estágio e passa a ser sua",
+      "Acompanho psicólogos em início de carreira na discussão de casos, no manejo clínico e nas dúvidas que aparecem quando a prática deixa de ser estágio e passa a ser sua.",
     features: [
       "Encontros online, em português",
       "Discussão de casos e manejo clínico",
