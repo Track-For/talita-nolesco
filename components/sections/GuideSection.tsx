@@ -27,7 +27,7 @@ export function GuideSection({ guide }: { guide: Guide }) {
           <h2 id="guide-title">{guide.title}</h2>
           <p>
             Preparei este material para ajudar você a refletir sobre como a
-            ansiedade pode aproximar o futuro da experiência presente
+            ansiedade pode trazer o futuro para dentro do seu presente.
           </p>
           <ShineLink
             href={guide.href}

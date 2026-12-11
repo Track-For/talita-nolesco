@@ -3,13 +3,12 @@ import { ShineLink } from "@/components/ui/ShineLink";
 import { abroad } from "@/data/abroad";
 
 type AbroadSectionProps = {
-  schedulingHref: string;
   whatsappHref: string | null;
 };
 
 const factIcons = [Globe2, Clock3, MessagesSquare] as const;
 
-export function AbroadSection({ schedulingHref, whatsappHref }: AbroadSectionProps) {
+export function AbroadSection({ whatsappHref }: AbroadSectionProps) {
   return (
     <section
       aria-labelledby="exterior-title"
@@ -50,9 +49,8 @@ export function AbroadSection({ schedulingHref, whatsappHref }: AbroadSectionPro
         </div>
 
         <div className="abroad-actions" data-reveal>
-          <ShineLink href={schedulingHref}>Ver horários no meu fuso</ShineLink>
           {whatsappHref ? (
-            <ShineLink href={whatsappHref} variant="text">
+            <ShineLink href={whatsappHref}>
               Tirar dúvidas pelo WhatsApp
             </ShineLink>
           ) : null}

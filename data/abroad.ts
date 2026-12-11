@@ -3,7 +3,7 @@ export const abroad = {
   kicker: "Para quem mora fora do Brasil",
   title: "Terapia em português para você que vive longe de casa",
   lead:
-    "Atendo online brasileiros que moram no exterior e querem um espaço para falar da saudade, da solidão, da ansiedade e da adaptação a um novo país. Você fala na sua língua, sem precisar traduzir o que sente",
+    "Atendo online brasileiros que moram fora e procuram um espaço para falar da saudade, da solidão, das ansiedades e da adaptação a um novo país. Aqui você fala na sua língua, sem precisar traduzir o que sente.",
   facts: [
     {
       title: "Brasileiros no exterior",
@@ -11,7 +11,7 @@ export const abroad = {
     },
     {
       title: "Horário no seu fuso",
-      detail: "A agenda online mostra os horários no fuso de onde você está",
+      detail: "Combinamos um horário no seu fuso após a confirmação do pagamento",
     },
     {
       title: "Atendimento em português",
@@ -22,17 +22,17 @@ export const abroad = {
     {
       title: "Solidão e não pertencimento",
       description:
-        "Para elaborar a distância, a saudade e a sensação de estar entre dois lugares sem se sentir em casa em nenhum deles",
+        "Para falar da distância, da saudade e da sensação de estar entre dois lugares, sem se sentir em casa em nenhum deles.",
     },
     {
       title: "Ansiedade longe da rede de apoio",
       description:
-        "Para olhar com calma para o que desperta a ansiedade, escutar o que o corpo comunica e pensar juntos nos momentos mais difíceis, sem a sua rede por perto",
+        "Para olhar com calma para o que desperta a ansiedade, escutar o que o corpo comunica e cuidar dos momentos mais difíceis, mesmo sem a sua rede de apoio por perto.",
     },
     {
       title: "Cansaço de recomeçar em outro país",
       description:
-        "Para falar do desgaste de dar conta do trabalho, da língua, da burocracia e de uma rotina nova longe das pessoas com quem você costumava contar",
+        "Para falar do cansaço de dar conta do trabalho, da língua, da burocracia e de uma rotina nova, longe das pessoas com quem você costumava contar.",
     },
   ],
 } as const;

@@ -13,8 +13,14 @@ export const talita = {
   },
   hero: {
     title: "Psicoterapia online, um espaço para falar de você.",
-    description:
-      "Sou psicóloga e atendo online, em português, quem vive no Brasil ou no exterior. Um espaço de escuta para falar de ansiedade, desânimo, relações e da forma como você se vê, construído com você, sem pressa e sem fórmulas prontas",
+    paragraphs: [
+      "Sou psicóloga e realizo atendimentos online, em português, para quem vive no Brasil ou em qualquer parte do mundo.",
+      "Um espaço de escuta e acolhimento, onde você pode falar sobre suas ansiedades, seus desânimos, suas relações e a forma como se enxerga.",
+      "Um processo construído junto com você, respeitando sua história e seu tempo. Sem pressa, sem julgamentos e sem fórmulas prontas.",
+    ],
+    get description() {
+      return this.paragraphs.join(" ");
+    },
     status: "provisorio" as ContentStatus,
   },
   about: {
@@ -51,7 +57,6 @@ export const talita = {
     label: "Solicitar informações sobre o atendimento",
     displayPhone: "+55 13 99105-4065",
     email: "psitalitanolasco@gmail.com",
-    schedulingHref: "https://calendar.app.google/xyeXcCpe66M8kiPf6",
     whatsappNumber: "5513991054065",
     status: "confirmado" as ContentStatus,
     note: "Contato profissional pelo WhatsApp.",
@@ -76,31 +81,31 @@ export const approachConcepts = [
     title: "Escuta",
     sides: 3,
     description:
-      "Ofereço um espaço para você nomear experiências e perceber o que pede atenção, no ritmo que for possível",
+      "Um espaço para você colocar em palavras o que está vivendo e perceber o que pede atenção, no seu tempo.",
   },
   {
     title: "Acolhimento",
     sides: 4,
     description:
-      "Acolho dúvidas e emoções sem pressa e sem reduzir a sua experiência a rótulos",
+      "Suas dúvidas e emoções são recebidas sem pressa, sem julgamentos e sem rótulos.",
   },
   {
     title: "Compreensão",
     sides: 5,
     description:
-      "Em nossa conversa, considero emoções, relações, escolhas e contexto, sem respostas prontas sobre a sua história",
+      "Olhamos juntos para suas emoções, suas relações, suas escolhas e o contexto em que você vive, sem respostas prontas.",
   },
   {
     title: "Elaboração",
     sides: 8,
     description:
-      "Aos poucos, buscamos juntos outras formas de nomear e olhar para aquilo que parecia difícil de organizar",
+      "Aos poucos, encontramos juntos outras formas de olhar para aquilo que parecia difícil de organizar.",
   },
   {
     title: "Sentido",
     sides: 24,
     description:
-      "Trago perguntas que podem ajudar você a olhar para valores e possibilidades, sem impor uma sequência rígida ao processo",
+      "Com perguntas, ajudo você a olhar para seus valores e suas possibilidades, sem impor um caminho único.",
   },
 ] as const;
 
@@ -108,22 +113,22 @@ export const journey = [
   {
     title: "Conhecer as modalidades",
     description:
-      "Veja as formas de atendimento online, em português, e escolha qual delas você quer entender melhor",
+      "Conheça as formas de atendimento online, em português, e veja qual delas faz mais sentido para você.",
   },
   {
     title: "Solicitar informações",
     description:
-      "Escolha um horário na agenda online ou fale comigo pelo WhatsApp, de qualquer país, para tirar suas dúvidas",
+      "Fale comigo pelo WhatsApp, de qualquer parte do mundo, e tire suas dúvidas sobre o atendimento.",
   },
   {
     title: "Alinhar os detalhes",
     description:
-      "Combinamos formato, frequência, horário (no seu fuso, se você mora fora) e as demais condições do atendimento",
+      "Combinamos juntos formato, frequência e pagamento. Após a confirmação do Pix, marcamos um horário no seu fuso.",
   },
   {
     title: "Iniciar o acompanhamento",
     description:
-      "Começamos o acompanhamento online, de onde você estiver. O caminho se constrói sessão a sessão, e podemos revisar juntos como ele está sendo para você",
+      "Começamos o acompanhamento online, de onde você estiver. O processo é construído sessão a sessão, e podemos conversar sempre sobre como ele está sendo para você.",
   },
 ] as const;
 
