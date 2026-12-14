@@ -21,6 +21,27 @@ export function MotionOrchestrator({ children }: { children: ReactNode }) {
 
       const media = gsap.matchMedia();
 
+      media.add("(max-width: 900px)", () => {
+        const panels = scope.querySelectorAll<HTMLElement>("[data-service-panel]");
+        const heightProperty = "--service-panel-height";
+        const updateHeight = (panel: HTMLElement) => {
+          panel.style.setProperty(heightProperty, `${panel.offsetHeight}px`);
+        };
+        const observer = new ResizeObserver((entries) => {
+          entries.forEach(({ target }) => updateHeight(target as HTMLElement));
+        });
+
+        panels.forEach((panel) => {
+          updateHeight(panel);
+          observer.observe(panel, { box: "border-box" });
+        });
+
+        return () => {
+          observer.disconnect();
+          panels.forEach((panel) => panel.style.removeProperty(heightProperty));
+        };
+      });
+
       media.add("(prefers-reduced-motion: no-preference)", () => {
         const heroWords = gsap.utils.toArray<HTMLElement>(
           "[data-hero-word]",

@@ -3885,13 +3885,16 @@ h3 {
   }
 
   .service-panels {
-    gap: 1.25rem;
-    padding-block-end: 1rem;
+    gap: 4.25rem;
+    padding-block-end: 2rem;
   }
 
   .service-panel {
-    position: relative;
-    top: auto;
+    position: sticky;
+    top: min(
+      calc(var(--header-height) + 0.8rem),
+      calc(100svh - var(--service-panel-height, 0px) - 0.8rem)
+    );
     min-height: auto;
     grid-template-columns: 1fr;
     padding: 1.7rem 1.4rem;
