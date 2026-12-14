@@ -3885,26 +3885,17 @@ h3 {
   }
 
   .service-panels {
-    gap: 4rem;
+    gap: 1.25rem;
     padding-block-end: 1rem;
   }
 
   .service-panel {
-    position: sticky;
-    top: calc(var(--header-height) + 0.8rem);
-    min-height: min(68svh, 28rem);
+    position: relative;
+    top: auto;
+    min-height: auto;
     grid-template-columns: 1fr;
     padding: 1.7rem 1.4rem;
     box-shadow: 0 1.5rem 4rem color-mix(in srgb, var(--plum-deep) 20%, transparent);
-    transform-origin: center top;
-  }
-
-  .service-panel:nth-child(1) {
-    z-index: 1;
-  }
-
-  .service-panel:nth-child(2) {
-    z-index: 2;
   }
 
   .service-panel h3 {

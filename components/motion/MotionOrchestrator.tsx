@@ -908,22 +908,24 @@ export function MotionOrchestrator({ children }: { children: ReactNode }) {
             });
         });
 
-        const servicePanels = gsap.utils.toArray<HTMLElement>(
-          "[data-service-panel]",
-          scope,
-        );
-        servicePanels.slice(0, -1).forEach((panel, index) => {
-          gsap.to(panel, {
-            scale: 0.94,
-            opacity: 0.58,
-            transformOrigin: "center top",
-            ease: "none",
-            scrollTrigger: {
-              trigger: servicePanels[index + 1],
-              start: "top 78%",
-              end: "top 18%",
-              scrub: 0.65,
-            },
+        media.add("(min-width: 901px)", () => {
+          const servicePanels = gsap.utils.toArray<HTMLElement>(
+            "[data-service-panel]",
+            scope,
+          );
+          servicePanels.slice(0, -1).forEach((panel, index) => {
+            gsap.to(panel, {
+              scale: 0.94,
+              opacity: 0.58,
+              transformOrigin: "center top",
+              ease: "none",
+              scrollTrigger: {
+                trigger: servicePanels[index + 1],
+                start: "top 78%",
+                end: "top 18%",
+                scrub: 0.65,
+              },
+            });
           });
         });
 
