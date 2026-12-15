@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Script from "next/script";
+import { CookieConsent } from "@/components/CookieConsent";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
 import "./globals.css";
 import { allowIndexing, homeUrl, site } from "@/lib/site";
@@ -47,13 +47,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html className={`${manrope.variable} ${cormorant.variable}`} lang={site.language}>
       <body>
-        <Script id="gtm-init">{`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          window.dataLayer.push({'gtm.start': Date.now(), event: 'gtm.js'});
-        `}</Script>
-        <Script src="https://www.googletagmanager.com/gtm.js?id=GTM-PFWTN7R9" />
+        <CookieConsent />
         {children}
         {talita.contact.href && (
           <a
