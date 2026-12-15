@@ -3,7 +3,7 @@ import { socialLinks } from "@/data/socials";
 import { visibleServices } from "@/data/services";
 import { talita } from "@/data/talita";
 
-import { homeUrl, site } from "@/lib/site";
+import { homeUrl, site, siteUpdatedAt } from "@/lib/site";
 
 export function buildJsonLd() {
   const id = (fragment: string) => `${homeUrl ?? ""}#${fragment}`;
@@ -34,6 +34,8 @@ export function buildJsonLd() {
         about: ref("talita"),
         mainEntity: ref("atendimentos"),
         hasPart: ref("duvidas"),
+        dateModified: siteUpdatedAt,
+        ...(image && { primaryImageOfPage: { "@type": "ImageObject", url: image } }),
       },
       {
         "@type": "Person",
@@ -44,7 +46,30 @@ export function buildJsonLd() {
         url: homeUrl,
         image,
         knowsLanguage: language,
-        knowsAbout: ["Ansiedade", "Depressão", "Relacionamentos", "Autoestima", "Supervisão clínica"],
+        knowsAbout: [
+          "Psicoterapia online",
+          "Ansiedade",
+          "Depressão",
+          "Relacionamentos",
+          "Autoestima",
+          "Saúde mental de brasileiros no exterior",
+          "Supervisão clínica",
+        ],
+        identifier: {
+          "@type": "PropertyValue",
+          propertyID: "CRP",
+          name: "Conselho Regional de Psicologia",
+          value: talita.crp.value,
+        },
+        hasCredential: {
+          "@type": "EducationalOccupationalCredential",
+          credentialCategory: "Registro profissional",
+          name: `Psicóloga, CRP ${talita.crp.value}`,
+          recognizedBy: {
+            "@type": "Organization",
+            name: "Conselho Regional de Psicologia de São Paulo (CRP-06)",
+          },
+        },
         worksFor: ref("consultorio"),
         sameAs,
       },
@@ -54,6 +79,13 @@ export function buildJsonLd() {
         name: `${talita.name} · Psicoterapia online`,
         url: homeUrl,
         founder: ref("talita"),
+        ...(homeUrl && { logo: new URL("images/Logo.png", homeUrl).href }),
+        image,
+        sameAs,
+        areaServed: [
+          { "@type": "Country", name: "Brasil" },
+          { "@type": "Place", name: "Brasileiros no exterior" },
+        ],
         contactPoint: {
           "@type": "ContactPoint",
           telephone: `+${talita.contact.whatsappNumber}`,

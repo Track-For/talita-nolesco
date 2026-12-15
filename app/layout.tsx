@@ -18,12 +18,22 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  ...(homeUrl && { metadataBase: new URL(homeUrl), alternates: { canonical: homeUrl } }),
+  ...(homeUrl && {
+    metadataBase: new URL(homeUrl),
+    alternates: {
+      canonical: homeUrl,
+      // Uma versão só, em português, para quem está no Brasil e no exterior.
+      languages: { "pt-BR": homeUrl, "x-default": homeUrl },
+    },
+  }),
   ...(site.googleVerification && { verification: { google: site.googleVerification } }),
   title: site.title,
   description: site.description,
   applicationName: site.name,
-  authors: [{ name: site.name }],
+  authors: [{ name: site.name, url: homeUrl }],
+  creator: site.name,
+  category: "Saúde mental",
+  formatDetection: { telephone: false, email: false, address: false },
   openGraph: {
     title: site.title,
     description: site.description,

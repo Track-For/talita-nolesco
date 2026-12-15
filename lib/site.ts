@@ -31,6 +31,9 @@ export const site = {
   googleVerification: process.env.GOOGLE_SITE_VERIFICATION?.trim(),
 };
 
+// Data da última revisão de conteúdo (sitemap e schema). Atualizar quando o texto mudar.
+export const siteUpdatedAt = "2026-12-15";
+
 export const homeUrl = site.url ? `${site.url}/` : undefined;
 
 export const allowIndexing =

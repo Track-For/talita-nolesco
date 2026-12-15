@@ -9,7 +9,9 @@ export function DirectionalHeading({
 }: DirectionalHeadingProps) {
   return (
     <h2 className={className}>
-      {lines.map((line, index) => (
+      {lines.map((line, index) => [
+        // Espaço entre as linhas: sem ele, Google e IAs leem "dedicadaà escuta".
+        index > 0 ? " " : null,
         <span className="directional-line" key={line}>
           <span
             className="directional-line__inner"
@@ -18,8 +20,8 @@ export function DirectionalHeading({
           >
             {line}
           </span>
-        </span>
-      ))}
+        </span>,
+      ])}
     </h2>
   );
 }
