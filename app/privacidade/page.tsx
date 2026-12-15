@@ -1,3 +1,4 @@
+import { CookiePreferences } from "@/components/CookieConsent";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { allowIndexing, site } from "@/lib/site";
@@ -21,10 +22,17 @@ export default function PrivacyPage() {
       <article>
         <p className="section-kicker">Privacidade</p>
         <h1>Como trato seus dados neste site.</h1>
+        <h2>Cookies e anúncios</h2>
         <p>
-          Esta versão conceitual não possui área de login, cookies de análise,
-          pixel de publicidade ou ferramenta de acompanhamento de comportamento.
+          Se você aceitar, o site carrega o Google Tag Manager para medir visitas
+          e o desempenho dos anúncios. Se recusar, você pode continuar navegando
+          sem carregar essa ferramenta.
         </p>
+        <p>
+          Sua escolha fica salva neste navegador até você mudar a preferência
+          ou limpar os dados do site.
+        </p>
+        <CookiePreferences />
         <h2>Contato profissional</h2>
         <p>
           O formulário de contato funciona apenas no seu navegador. As informações
